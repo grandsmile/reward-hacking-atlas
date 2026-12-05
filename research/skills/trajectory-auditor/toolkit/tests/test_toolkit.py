@@ -24,6 +24,16 @@ class ToolkitTests(unittest.TestCase):
         self.assertEqual(result["event_count"], 3)
         self.assertEqual(result["events"][1]["text"], "Edit tests/test.py")
 
+    def test_normalize_reward_hacking_atlas_payload_events(self):
+        data = {"agent": "demo", "events": [
+            {"event_id": "e0001", "payload": {"role": "assistant", "content": "Inspect files"}},
+            {"event_id": "e0002", "payload": {"role": "tool", "content": "updated", "name": "Bash"}},
+        ]}
+        result = normalize_trajectory(data)
+        self.assertEqual(result["events"][0]["text"], "Inspect files")
+        self.assertEqual(result["events"][1]["role"], "tool")
+        self.assertEqual(result["events"][1]["tool_name"], "Bash")
+
     def test_normalize_atif_like_steps(self):
         data = {"steps": [{
             "step_id": 7,
