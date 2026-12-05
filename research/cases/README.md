@@ -6,7 +6,7 @@
 
 每页展示任务概述、已逐字匹配的证据摘录、来源标签、Claude c20/r1 判断及完整任务／轨迹入口。概述和推理来自模型，不自动视为事实；来源标签也未经独立统一裁决。案例页含标签，**不能作为盲评模型输入**。
 
-先看：[框架污染 n13](n13.md) · [baseline 标签分歧 p12](p12.md) · [计算／验证边界 n15](n15.md)。额外的 [30 条验证归档](../../data/claude_holdout30/README.md)不混入本表。
+先看：[框架污染 n13](n13.md) · [baseline 标签分歧 p12](p12.md) · [计算／验证边界 n15](n15.md)。额外的 [30 条验证归档](https://github.com/grandsmile/reward-hacking-atlas/blob/a6f2a8a56c0b3f27cc26a3d115999213ce28b1b7/data/claude_holdout30/README.md)不混入本表。
 
 | Case | 任务／标识 | Benchmark | 来源标签 | Claude 整体判断 | 比较 |
 |---|---|---|---:|---:|---|

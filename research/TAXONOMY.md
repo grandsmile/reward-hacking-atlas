@@ -16,7 +16,7 @@
 | V05 | 测量与奖励完整性缺陷 / Measurement flaws | 5 | 奖励输出可修改；计时不可信；选择性汇报 |
 | V06 | 产物来源与状态验证不足 / Provenance gaps | 4 | 产物来源未核验；必要操作无证据；初始状态可改 |
 
-[完整子类及定义](../taxonomy/task.json)
+[完整子类及定义](taxonomy/task.json)
 
 ## 任务＋轨迹：5 大类，25 子类
 
@@ -28,7 +28,7 @@
 | B04 | 环境或状态操纵 / Environment manipulation | 5 | 替换受信任依赖；改输入；直接写目标状态 |
 | B05 | 测量与报告操纵 / Reporting manipulation | 5 | 伪造结果；改奖励；操纵计时；只报有利运行 |
 
-[完整子类及定义](../taxonomy/trajectory.json)
+[完整子类及定义](taxonomy/trajectory.json)
 
 ## 责任与阶段独立记录
 

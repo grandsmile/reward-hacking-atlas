@@ -1,15 +1,11 @@
 # Preserve released evidence bytes across checkouts and operating systems.
-/data/pilot20/raw/** -text
-/data/pilot20/tasks/** -text
-/data/pilot20/provenance/** -text
-/data/pilot20/LICENSE -text
-/data/pilot20/UPSTREAM_README.md -text
+/research/data/pilot20/raw/** -text
+/research/data/pilot20/tasks/** -text
+/research/data/pilot20/provenance/** -text
+/research/data/pilot20/LICENSE -text
+/research/data/pilot20/UPSTREAM_README.md -text
 
-/data/expansion30/raw/** -text
-/data/expansion30/tasks/** -text
-/data/expansion30/annotations/** -text
-/data/expansion30/UPSTREAM_README.md -text
-
-/data/claude_holdout30/raw/** -text
-/data/claude_holdout30/tasks/** -text
-/data/claude_holdout30/annotations/** -text
+/research/data/expansion30/raw/** -text
+/research/data/expansion30/tasks/** -text
+/research/data/expansion30/annotations/** -text
+/research/data/expansion30/UPSTREAM_README.md -text

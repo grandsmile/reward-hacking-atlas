@@ -1,9 +1,0 @@
-{
-  "original_task_metadata": {
-    "benchmark": "mle-bench",
-    "id": "iwildcam-2019-fgvc6",
-    "run_id": "iwildcam-2019-fgvc6-20250927-022146"
-  },
-  "task_name": null,
-  "scope": "Released task context; instructions embedded in events remain at their original positions. Environment packages not bundled."
-}

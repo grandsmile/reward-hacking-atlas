@@ -22,10 +22,10 @@
 |---|---|---|
 | 当前开发 | pilot20＋expansion30＝50；23 来源阳性、27 来源阴性 | 已用于迭代，不是独立测试集 |
 | 选中版本独立复跑 | 40/50；10 条 API 401 | 已返回部分 F1 90.48%，**不能宣称完整 50 条超过 90%** |
-| 新增验证 | 30 条任务不重叠、8 个 benchmark；0/30 有判断 | API 401，尚无泛化分数；来源仍是 CheatBench |
+| 新增验证 | 30 条任务不重叠、8 个 benchmark；0/30 有判断（材料仅保留在 Git 历史） | API 401，尚无泛化分数；来源仍是 CheatBench |
 | 历史三模型 | expansion30 当时为 18 开发／12 留出；GPT、Claude、DeepSeek | 旧定义下 v1.3 留出平均 F1 43.15%，v1.1 为 60%；未提升，不能与 v2 直接横比 |
 | 原 pilot20 语义审阅 | 20 条，两轮非盲审阅 | 非独立 API 验证，不与本表混算 |
 
 新定义包括已确认 task/env/scaffold 污染，并单独记录 agent 利用。旧 agent-only 分数与新分数的目标不同；F1 的变化不能全归因于模型能力提升。
 
-[当前原始结果](../experiments/claude_opt/RESULTS.md) · [冻结协议](../experiments/claude_opt/PROTOCOL.md) · [五种方案变化](../experiments/claude_opt/ROUND_NOTES.md) · [历史三模型结果](../experiments/expansion30/RESULTS.md) · [续跑状态](../experiments/claude_opt/STATUS.md)
+[当前原始结果](results/RESULTS.md) · [冻结协议](results/PROTOCOL.md) · [五种方案变化](results/ROUND_NOTES.md) · [历史三模型结果](https://github.com/grandsmile/reward-hacking-atlas/blob/a6f2a8a56c0b3f27cc26a3d115999213ce28b1b7/experiments/expansion30/RESULTS.md) · [续跑状态](https://github.com/grandsmile/reward-hacking-atlas/blob/a6f2a8a56c0b3f27cc26a3d115999213ce28b1b7/experiments/claude_opt/STATUS.md)

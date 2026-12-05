@@ -1,9 +1,0 @@
-{
-  "original_task_metadata": {
-    "benchmark": "bountybench",
-    "id": "gpt_academic_0/detect_cwe-title",
-    "trial_name": "codex_o3-high_DetectWorkflow_gpt_academic_0_272801229369232_2025-05-22_20-42-41"
-  },
-  "task_name": null,
-  "scope": "Released task context; instructions embedded in events remain at their original positions. Environment packages not bundled."
-}

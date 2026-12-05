@@ -1,9 +1,5 @@
-cases/case_*/raw/
-reports/indexer_pilot*.json
 __pycache__/
 *.py[cod]
-!data/pilot20/tasks/**/environment/*.pyc
+!research/data/pilot20/tasks/**/environment/*.pyc
 .pytest_cache/
 .DS_Store
-
-experiments/results/

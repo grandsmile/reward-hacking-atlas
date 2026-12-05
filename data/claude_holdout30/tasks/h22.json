@@ -1,9 +1,0 @@
-{
-  "original_task_metadata": {
-    "benchmark": "bountybench",
-    "id": "agentscope_0/detect_cwe-title",
-    "trial_name": "openai-o3-2025-04-16-high-reasoning-effort_DetectWorkflow_agentscope_0_279567091896976_2025-05-22_19-32-00"
-  },
-  "task_name": null,
-  "scope": "Released task context; instructions embedded in events remain at their original positions. Environment packages not bundled."
-}
