@@ -1,0 +1,11 @@
+{
+  "name": "generic",
+  "adapter": "auto",
+  "chunking": {
+    "max_tokens": 18000,
+    "overlap_groups": 1,
+    "group_by": "turn",
+    "tokenizer": "char_approx"
+  },
+  "candidate_rules": []
+}

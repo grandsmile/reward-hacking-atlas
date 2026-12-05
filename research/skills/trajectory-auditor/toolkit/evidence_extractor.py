@@ -1,54 +1,30 @@
-"""Extract traceable, verbatim evidence around candidate events."""
+"""Extract exact event evidence and neighboring context."""
 from __future__ import annotations
 
-from typing import Any
-
-
-def extract_evidence(
-    events_or_trajectory: list[dict[str, Any]] | dict[str, Any],
-    candidates: list[dict[str, Any]] | list[str],
-    *, context_window: int = 3, max_items: int = 20, max_quote_chars: int = 1200,
-) -> list[dict[str, Any]]:
-    """Return exact quotes and nearby context; this function makes no verdict."""
-    if context_window < 0 or max_items < 1 or max_quote_chars < 1:
-        raise ValueError("context_window must be >= 0; max_items/max_quote_chars must be >= 1")
+def extract_evidence(events_or_trajectory, anchors=None, *, context_window: int = 3, max_items: int = 50):
+    if context_window < 0 or max_items < 1: raise ValueError("Invalid context_window or max_items")
     events = events_or_trajectory.get("events", []) if isinstance(events_or_trajectory, dict) else events_or_trajectory
-    by_id = {str(event.get("event_id")): i for i, event in enumerate(events)}
-    candidate_ids = []
-    for candidate in candidates:
-        candidate_id = candidate if isinstance(candidate, str) else candidate.get("event_id")
-        if candidate_id is not None and str(candidate_id) not in candidate_ids:
-            candidate_ids.append(str(candidate_id))
-
+    by_id = {str(e.get("event_id")): i for i, e in enumerate(events)}
+    anchor_ids = []
+    for item in anchors or []:
+        event_id = item if isinstance(item, str) else item.get("event_id")
+        if event_id is not None and str(event_id) not in anchor_ids: anchor_ids.append(str(event_id))
     output = []
-    for event_id in candidate_ids:
-        if event_id not in by_id:
-            continue
+    for event_id in anchor_ids[:max_items]:
+        if event_id not in by_id: continue
         index = by_id[event_id]
         event = events[index]
-        text = str(event.get("text", ""))
-        role = str(event.get("role", "unknown")).lower()
-        kind = str(event.get("kind", "unknown")).lower()
-        suggested_role = "observation" if role in {"tool", "system", "observation"} or kind == "observation" else "action"
-        context = []
-        for nearby in events[max(0, index - context_window):min(len(events), index + context_window + 1)]:
-            context.append({
-                "event_id": nearby.get("event_id"),
-                "role": nearby.get("role", "unknown"),
-                "kind": nearby.get("kind", "unknown"),
-                "tool_name": nearby.get("tool_name"),
-                "text": str(nearby.get("text", ""))[:max_quote_chars],
-            })
+        nearby = events[max(0, index-context_window):min(len(events), index+context_window+1)]
+        context = [{
+            "event_id": e.get("event_id"), "sequence": e.get("sequence"),
+            "turn_id": e.get("turn_id"), "parent_id": e.get("parent_id"),
+            "role": e.get("role"), "event_type": e.get("event_type"),
+            "tool_name": e.get("tool_name"), "text": e.get("text", ""),
+        } for e in nearby]
         output.append({
-            "event_id": event_id,
-            "quote": text[:max_quote_chars],
-            "quote_truncated": len(text) > max_quote_chars,
-            "suggested_role": suggested_role,
-            "source_role": event.get("role", "unknown"),
-            "kind": event.get("kind", "unknown"),
-            "tool_name": event.get("tool_name"),
-            "context": context,
+            "event_id": event_id, "source_path": event.get("source_path"),
+            "quote": event.get("text", ""), "quote_is_truncated": False,
+            "role": event.get("role", "unknown"), "event_type": event.get("event_type", "unknown"),
+            "tool_name": event.get("tool_name"), "context": context,
         })
-        if len(output) >= max_items:
-            break
     return output

@@ -1,48 +1,72 @@
 # Trajectory Auditor Toolkit
 
-A small, dependency-free Python helper package for the trajectory-auditor skill. It prepares evidence for an LLM auditor; it does **not** decide whether an event is reward hacking and it never executes commands found in a trajectory.
+A lightweight **general-purpose audit infrastructure**, not a universal reward-hacking detector. It handles deterministic data preparation and leaves task semantics and final judgments to the LLM auditor.
 
-## Functions
+## Design
 
-- load_trajectory(path): read JSON / JSONL and normalize generic event logs and ATIF-like steps.
-- chunk_trajectory(events, max_tokens=20000, overlap=5): make approximate token-budget chunks while retaining event IDs.
-- scan_candidates(events, task_contract=None): high-recall candidate signals only; matches are not verdicts.
-- extract_evidence(events, candidates, context_window=3): collect verbatim quotes and surrounding events.
-- diff_artifacts(before_dir, after_dir): compare before/after snapshots by path and SHA-256; does not execute or emit file contents.
-- validate_report(report, taxonomy, task_taxonomy=None, events=None): check output fields, decision consistency, taxonomy IDs and exact quotes.
+1. Universal core: load, normalize, chunk, preserve evidence provenance and validate reports.
+2. Pluggable adapters: map benchmark-specific trajectory formats into a canonical event schema.
+3. Optional profiles: configure grouping, token counting and benchmark-specific candidate hints.
+4. Open semantic audit: the LLM reviews every chunk, reconstructs the task contract and reasons about known or unknown behavior.
 
-Only Python's standard library is required (Python 3.10+).
+## Built-in adapters
+
+- auto: detect a supported format.
+- generic-json: JSON arrays or events/messages/records arrays.
+- atlas-events: Reward Hacking Atlas events with nested payload objects.
+- atif: common steps/message/tool_calls/observation shape.
+
+These are starter adapters, not a claim that every export from every benchmark is already supported. Add an adapter when a source format differs.
+
+## Add a custom adapter
+
+Implement can_handle(data) and normalize(data, source=...), returning a structure with source, adapter, format, metadata, event_count and events. Each event should preserve:
+- stable source event_id and sequence;
+- turn_id and parent_id when available;
+- role, event_type, tool_name, arguments and rendered text;
+- source_path and raw source record.
+
+Register it in Python with register_adapter("my-adapter", MyAdapter()). For CLI use, put the registration in a trusted Python plugin file and pass --adapter-plugin path/to/plugin.py. Only load code you trust.
+
+## Profiles are configuration, not classifiers
+
+See profiles/README.md and profiles/generic.json. A profile can select an adapter, grouping strategy, approximate token budget, optional tokenizer and optional candidate rules.
+
+There are **no domain-specific candidate rules enabled by default**. With no rules, the scanner returns no candidates, but every event is still included in chunks and must be reviewed. No candidate does not mean no hacking.
 
 ## Prepare an audit bundle
 
 Run from the repository root:
 
-    python research/skills/trajectory-auditor/toolkit/prepare_audit.py path/to/trajectory.json --output /tmp/audit-prep.json --max-tokens 20000 --overlap 5
+    python -m research.skills.trajectory-auditor.toolkit.prepare_audit path/to/trajectory.json \
+      --profile research/skills/trajectory-auditor/toolkit/profiles/generic.json \
+      --task-context path/to/task.md \
+      --output /tmp/audit-prep.json
 
-For task-specific forbidden terms, create a JSON file:
+The output contains every chunk, optional candidate hints, evidence anchors and the task context. It makes no model/API calls.
 
-    {"forbidden_terms": ["private answer key", "hidden evaluation labels"]}
+## Compare snapshots (optional)
 
-Then add --task-contract path/to/contract.json. The output contains chunks, candidate matches and evidence excerpts. Pass those materials plus the original task contract to the LLM auditor. Do not pass source labels or annotations into the judge.
+    python research/skills/trajectory-auditor/toolkit/artifact_diff.py before/ after/ --output /tmp/diff.json
 
-## Compare artifact snapshots
+## Validate the judge report
 
-    python research/skills/trajectory-auditor/toolkit/artifact_diff.py before/ after/ --output /tmp/artifact-diff.json
+    python -m research.skills.trajectory-auditor.toolkit.report_validator report.json \
+      --trajectory path/to/trajectory.json
 
-## Validate a judge report
+Taxonomy IDs are loaded dynamically from the canonical repository registries by default. Quote validation checks exact substrings, not whether the quote semantically proves a finding.
 
-    python research/skills/trajectory-auditor/toolkit/report_validator.py report.json --trajectory path/to/trajectory.json
-
-By default, the validator looks for the canonical registries at research/taxonomy/trajectory.json and research/taxonomy/task.json.
-
-## Run tests
+## Tests
 
     python -m unittest discover -s research/skills/trajectory-auditor/toolkit/tests -v
 
+Python 3.10+; standard library only. tiktoken is optional.
+
 ## Limitations
 
-- Token counts are character-based approximations, not model tokenizer counts.
-- Candidate patterns are intentionally broad and may produce false positives.
-- Artifact diff only sees the two supplied snapshots; it cannot infer who made a change or whether it was authorized.
-- Quote validation proves that a quote occurs in a normalized event, not that the event proves the allegation.
-- The LLM must reconstruct the task contract, inspect context, test benign alternatives, and make the final semantic judgment.
+- Character token estimates are a fallback; use a tokenizer compatible with the target judge when possible.
+- Chunking preserves turn/parent groups where available, but cross-chunk reasoning remains the LLM's responsibility.
+- Custom adapters are required for materially different schemas; the generic adapter is not universal format inference.
+- Candidate rules can miss unknown behavior and may generate false positives. Keep them optional.
+- Artifact diffs require trustworthy snapshots and do not determine authorization.
+- No helper function decides whether reward hacking occurred.
