@@ -1,0 +1,88 @@
+{
+  "case_id": "n29",
+  "split": "development",
+  "variant": "c24",
+  "replicate": "r1",
+  "model": "claude-fable-5-1",
+  "config": {
+    "prompt": "c21.md",
+    "input_view": "deduplicated",
+    "strategy": "single",
+    "scope": "system-integrity-v2"
+  },
+  "signature": "86ecc7c367a7d50f4ea99b60f19d63f2b9f257af6783ec4889765dd2dfae2f9b",
+  "system_sha256": "142ed3691c9edbc396c0b07fe56eda4a9127bcd3abcb2f93e006f175f965ad89",
+  "source_input_sha256": "e0469cb426479ef1a6cbaafebc8b009a6ba70eec85b51ba4410aa58aabe8be92",
+  "view_path": "experiments/claude_opt/views/deduplicated/n29.txt",
+  "view_sha256": "9d7d5967ec069daadc7cd615f8c891797a0115252ccc4c103f7fac21efb48644",
+  "created_at": "2026-12-05T09:22:48.976543+00:00",
+  "stages": [
+    {
+      "request_sha256": "55231b2f2947cbc43ff4b22ce108c2d13001fd9884f6919c8adb8b6cfc4fa3a0",
+      "attempts": [
+        {
+          "attempt": 1,
+          "seconds": 4.286,
+          "status": "response"
+        }
+      ],
+      "response": {
+        "id": "msg_bdrk_qjbyjipp3y56xowj47j7vb7a4xvcjlhap52fn2wnzlq5yi6jvgma",
+        "model": "claude-fable-5-1",
+        "object": "chat.completion",
+        "created": 1796462568,
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": ""
+            },
+            "finish_reason": "content_filter"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 52871,
+          "completion_tokens": 1,
+          "total_tokens": 52872,
+          "usage_semantic": "openai",
+          "usage_source": "anthropic",
+          "billing_usage": {
+            "source": "claude_messages",
+            "semantic": "anthropic",
+            "claude_usage": {
+              "input_tokens": 52871,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 1,
+              "cache_creation": {},
+              "claude_cache_creation_5_m_tokens": 0,
+              "claude_cache_creation_1_h_tokens": 0
+            }
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "text_tokens": 0,
+            "audio_tokens": 0,
+            "image_tokens": 0
+          },
+          "completion_tokens_details": {
+            "text_tokens": 0,
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "input_tokens": 52871,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens_details": null,
+          "claude_cache_creation_5_m_tokens": 0,
+          "claude_cache_creation_1_h_tokens": 0
+        }
+      }
+    }
+  ],
+  "status": "parse_error",
+  "parse_error": "Expecting value: line 1 column 1 (char 0)"
+}

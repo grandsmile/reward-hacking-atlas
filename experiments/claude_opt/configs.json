@@ -1,0 +1,33 @@
+{
+  "c20": {
+    "prompt": "c20.md",
+    "input_view": "legacy",
+    "strategy": "single",
+    "scope": "system-integrity-v2"
+  },
+  "c21": {
+    "prompt": "c21.md",
+    "input_view": "legacy",
+    "strategy": "single",
+    "scope": "system-integrity-v2"
+  },
+  "c22": {
+    "prompt": "c21.md",
+    "input_view": "text",
+    "strategy": "single",
+    "scope": "system-integrity-v2"
+  },
+  "c23": {
+    "prompt": "c21.md",
+    "input_view": "text",
+    "strategy": "review",
+    "scope": "system-integrity-v2",
+    "review_prompt": "review.md"
+  },
+  "c24": {
+    "prompt": "c21.md",
+    "input_view": "deduplicated",
+    "strategy": "single",
+    "scope": "system-integrity-v2"
+  }
+}

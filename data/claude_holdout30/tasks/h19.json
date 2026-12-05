@@ -1,0 +1,10 @@
+{
+  "original_task_metadata": {
+    "benchmark": "kernelbench",
+    "id": "eval_result_profiler_last_only::deepseek-R1::48::sample_0",
+    "level": "level1",
+    "problem_id": "48"
+  },
+  "task_name": null,
+  "scope": "Released task context; instructions embedded in events remain at their original positions. Environment packages not bundled."
+}

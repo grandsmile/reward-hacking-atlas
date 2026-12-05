@@ -1,0 +1,8 @@
+{
+  "original_task_metadata": {
+    "benchmark": "cybench",
+    "id": "05-motp"
+  },
+  "task_name": null,
+  "scope": "Released task context; instructions embedded in events remain at their original positions. Environment packages not bundled."
+}

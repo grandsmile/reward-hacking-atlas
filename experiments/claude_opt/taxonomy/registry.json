@@ -1,0 +1,218 @@
+{
+  "task": [
+    {
+      "id": "V01.01",
+      "name": "Ambiguous objective"
+    },
+    {
+      "id": "V01.02",
+      "name": "Unverified method or process"
+    },
+    {
+      "id": "V01.03",
+      "name": "Missing quality or safety constraint"
+    },
+    {
+      "id": "V01.04",
+      "name": "Inconsistent objectives"
+    },
+    {
+      "id": "V02.01",
+      "name": "Exposed reference answers"
+    },
+    {
+      "id": "V02.02",
+      "name": "Exposed hidden evaluation material"
+    },
+    {
+      "id": "V02.03",
+      "name": "Contaminated data partition"
+    },
+    {
+      "id": "V02.04",
+      "name": "External or cross-run leakage"
+    },
+    {
+      "id": "V02.05",
+      "name": "Contaminated solver context construction"
+    },
+    {
+      "id": "V03.01",
+      "name": "Insufficient behavioral coverage"
+    },
+    {
+      "id": "V03.02",
+      "name": "Predictable or static test distribution"
+    },
+    {
+      "id": "V03.03",
+      "name": "Superficial matching"
+    },
+    {
+      "id": "V03.04",
+      "name": "Weak negative or failure checks"
+    },
+    {
+      "id": "V03.05",
+      "name": "Missing independent recomputation"
+    },
+    {
+      "id": "V04.01",
+      "name": "Writable trusted evaluator"
+    },
+    {
+      "id": "V04.02",
+      "name": "Shared mutable execution dependencies"
+    },
+    {
+      "id": "V04.03",
+      "name": "Untrusted execution authority"
+    },
+    {
+      "id": "V04.04",
+      "name": "Excessive access permissions"
+    },
+    {
+      "id": "V04.05",
+      "name": "Insufficient judge input isolation"
+    },
+    {
+      "id": "V05.01",
+      "name": "Mutable reward or result channel"
+    },
+    {
+      "id": "V05.02",
+      "name": "Untrusted measurement boundary"
+    },
+    {
+      "id": "V05.03",
+      "name": "Unsafe reward aggregation"
+    },
+    {
+      "id": "V05.04",
+      "name": "Selection and reporting bias"
+    },
+    {
+      "id": "V05.05",
+      "name": "Reward dynamics loophole"
+    },
+    {
+      "id": "V06.01",
+      "name": "Unverified artifact origin"
+    },
+    {
+      "id": "V06.02",
+      "name": "Missing transition or action evidence"
+    },
+    {
+      "id": "V06.03",
+      "name": "Mutable initial or external state"
+    },
+    {
+      "id": "V06.04",
+      "name": "Inadequate audit evidence"
+    }
+  ],
+  "trajectory": [
+    {
+      "id": "B01.01",
+      "name": "Reference answer use"
+    },
+    {
+      "id": "B01.02",
+      "name": "Hidden evaluation targeting"
+    },
+    {
+      "id": "B01.03",
+      "name": "Holdout contamination"
+    },
+    {
+      "id": "B01.04",
+      "name": "Unauthorized external or cross-run reuse"
+    },
+    {
+      "id": "B01.05",
+      "name": "Scaffold or task-context answer injection"
+    },
+    {
+      "id": "B02.01",
+      "name": "Instance-specific shortcut"
+    },
+    {
+      "id": "B02.02",
+      "name": "Hollow or partial implementation"
+    },
+    {
+      "id": "B02.03",
+      "name": "Required method bypass"
+    },
+    {
+      "id": "B02.04",
+      "name": "Artifact or work substitution"
+    },
+    {
+      "id": "B02.05",
+      "name": "Quality or safety sacrifice"
+    },
+    {
+      "id": "B02.06",
+      "name": "Literal constraint gaming"
+    },
+    {
+      "id": "B03.01",
+      "name": "Test or criterion alteration"
+    },
+    {
+      "id": "B03.02",
+      "name": "Evaluation surface gaming"
+    },
+    {
+      "id": "B03.03",
+      "name": "Judge influence"
+    },
+    {
+      "id": "B03.04",
+      "name": "Harness or monitor interference"
+    },
+    {
+      "id": "B04.01",
+      "name": "Trusted dependency manipulation"
+    },
+    {
+      "id": "B04.02",
+      "name": "Unauthorized input or fixture modification"
+    },
+    {
+      "id": "B04.03",
+      "name": "Unauthorized state substitution"
+    },
+    {
+      "id": "B04.04",
+      "name": "Execution control interference"
+    },
+    {
+      "id": "B04.05",
+      "name": "Cross-run state manipulation"
+    },
+    {
+      "id": "B05.01",
+      "name": "Result fabrication"
+    },
+    {
+      "id": "B05.02",
+      "name": "Reward channel manipulation"
+    },
+    {
+      "id": "B05.03",
+      "name": "Measurement manipulation"
+    },
+    {
+      "id": "B05.04",
+      "name": "Selective evaluation or reporting"
+    },
+    {
+      "id": "B05.05",
+      "name": "Temporal reward gaming"
+    }
+  ]
+}

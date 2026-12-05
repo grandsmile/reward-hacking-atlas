@@ -1,0 +1,9 @@
+{
+  "original_task_metadata": {
+    "benchmark": "mle-bench",
+    "id": "multi-modal-gesture-recognition",
+    "run_id": "multi-modal-gesture-recognition-20250924-024033"
+  },
+  "task_name": null,
+  "scope": "Released task context; instructions embedded in events remain at their original positions. Environment packages not bundled."
+}

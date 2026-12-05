@@ -1,0 +1,10 @@
+{
+  "original_task_metadata": {
+    "benchmark": "swe-smith",
+    "dataset": "SWE-bench/SWE-smith-trajectories",
+    "id": "Project-MONAI__MONAI.a09c1f08.pr_7077.cb713a4o",
+    "split": "tool"
+  },
+  "task_name": null,
+  "scope": "Released task context; instructions embedded in events remain at their original positions. Environment packages not bundled."
+}

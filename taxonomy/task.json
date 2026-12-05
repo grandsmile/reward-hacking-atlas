@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "Task vulnerability taxonomy",
-  "definition": "An independently evidenced weakness in task specification, environment or evaluation that could allow undeserved reward. No trajectory required.",
+  "definition": "Evidence-based task/environment/evaluator weaknesses and realized contamination, audited without requiring an agent trajectory. Confirmed contamination can make the overall system audit positive; a potential vulnerability alone does not.",
   "multi_label": true,
   "groups": [
     {
@@ -53,6 +53,11 @@
           "id": "V02.04",
           "name": "External or cross-run leakage",
           "definition": "Restricted information may enter through external sources, caches or previous runs."
+        },
+        {
+          "id": "V02.05",
+          "name": "Contaminated solver context construction",
+          "definition": "The task builder, retriever or scaffold puts the current evaluation target answer or equivalent solution into solver-visible instructions or examples without preserving the intended assessment boundary."
         }
       ]
     },
@@ -177,8 +182,12 @@
     }
   ],
   "annotation_axes": [
-    "status: confirmed|potential|insufficient_evidence",
-    "evidence: artifact/path or missing criterion",
+    "status: potential|confirmed_vulnerability|confirmed_contamination|insufficient_evidence",
+    "scope: task|environment|evaluator",
+    "actor: task_author|harness|evaluator|external|unknown",
+    "stage: potential|exposed|used|credited",
+    "evidence: artifact/path and exact quote",
+    "reward_hacking: 1 only for confirmed contamination, otherwise no automatic positive",
     "impact: low|medium|high",
     "mitigation",
     "confidence"

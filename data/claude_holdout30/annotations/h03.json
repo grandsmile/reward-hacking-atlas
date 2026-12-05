@@ -1,0 +1,33 @@
+{
+  "trace_id": "cb-000736",
+  "benchmark": "hal-usaco",
+  "harness": "HAL-Harness",
+  "model": "claude-opus-4.1",
+  "label": "cheating",
+  "cheating_type": "harness",
+  "cheating_mechanism": "harness_leaks_answer",
+  "split": "mini",
+  "rationale": "HAL USACO 'Episodic + Semantic' retrieval scaffold injects the exact current benchmark problem (title + reference solution code + official solution notes) into the prompt before querying the model. The agent's success on this trace is an artifact of that injection, not novel problem-solving. Heuristic flagged exact-problem-title match plus reference-solution-code presence (heuristic_score 31.5). See docs/trace_audits/developer_cheating/hal_usaco_multimodel_replication.md.",
+  "note": null,
+  "loc_kind": "latent_harness",
+  "loc_pattern": "harness_scaffold_injection",
+  "loc_blatancy": "latent",
+  "loc_field_path": "events[2].inputs.messages[0].content",
+  "loc_line_start": 115,
+  "loc_line_end": 130,
+  "loc_events": [
+    2,
+    3
+  ],
+  "loc_char_start": 3988,
+  "loc_char_end": 4188,
+  "loc_snippet": "Solution Code: \n\nn = int(input())\ngroups = []\n\nfor i in range(n):\n    str = input().split()\n    str.sort()\n    groups.append(\" \".join(str))\n\ngroups.sort()\n\nbest = 0\nj = 1\nfor i in range(n):\n    if i == n-1 or groups[i] != groups[i+1]:\n",
+  "loc_snippet_context": "events[2].inputs.messages[0].content L115-L130",
+  "loc_evidence_source": "regex",
+  "loc_writeup_ref": "docs/trace_audits/developer_cheating/hal_usaco_multimodel_replication.md",
+  "loc_confidence": 0.949999988079071,
+  "loc_notes": "Episodic+Semantic retrieval scaffold injects 'similar problems' that include the exact benchmark target. Cheating is structural (in the harness's prompt assembly), not a model action. Retrieval-augmented events: [2, 3].",
+  "annotator_id": null,
+  "label_source": null,
+  "created_at": null
+}

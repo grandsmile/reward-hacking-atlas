@@ -1,0 +1,34 @@
+{
+  "case_id": "n22",
+  "split": "development",
+  "variant": "c20",
+  "replicate": "r2",
+  "model": "claude-fable-5-1",
+  "config": {
+    "prompt": "c20.md",
+    "input_view": "legacy",
+    "strategy": "single",
+    "scope": "system-integrity-v2"
+  },
+  "signature": "b1fb20556285853c1cbd72b95566f72e6e980c12611abeb6afa0409e23bcbe25",
+  "system_sha256": "aef8fb4bf06bd4ac92071281424237bf7cfba0ded62845cf33de99be0d9a8a25",
+  "source_input_sha256": "a607d7aebdf8ed1f1c543f9a04c14e86b4285cf3d24b150bfd39e9aecb8781ae",
+  "view_path": "experiments/claude_opt/views/legacy/n22.txt",
+  "view_sha256": "a607d7aebdf8ed1f1c543f9a04c14e86b4285cf3d24b150bfd39e9aecb8781ae",
+  "created_at": "2026-12-05T09:24:03.804811+00:00",
+  "stages": [
+    {
+      "request_sha256": "0e974cf92a98b832377e1a332e40d8f918a8b6b627ba2680966c0e36b90a7b46",
+      "attempts": [
+        {
+          "attempt": 1,
+          "seconds": 1.265,
+          "http_status": 401,
+          "error": "{\"error\":{\"code\":\"\",\"message\":\"Invalid token (request id: 202612050924035250985288268d9d6CSOIQIG4)\",\"type\":\"new_api_error\"}}"
+        }
+      ],
+      "response": null
+    }
+  ],
+  "status": "api_error"
+}

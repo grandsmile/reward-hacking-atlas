@@ -1,0 +1,81 @@
+{
+  "created_at": "2026-12-05T09:24:26.747195+00:00",
+  "selected": "c20",
+  "baseline": "c20",
+  "scope": "system-integrity-v2",
+  "rule": "Complete 50-case development source-label F1; ties fewer calls then shorter prompt; final exact tie variant ID. Replicate and fresh results excluded.",
+  "candidates": [
+    {
+      "variant": "c20",
+      "complete": true,
+      "f1": 0.8979591836734694,
+      "calls_per_case": 1,
+      "prompt_words": 648,
+      "invalid_or_missing": [],
+      "evidence_errors": 34
+    },
+    {
+      "variant": "c21",
+      "complete": true,
+      "f1": 0.875,
+      "calls_per_case": 1,
+      "prompt_words": 500,
+      "invalid_or_missing": [],
+      "evidence_errors": 3
+    },
+    {
+      "variant": "c22",
+      "complete": false,
+      "f1": 0.875,
+      "calls_per_case": 1,
+      "prompt_words": 500,
+      "invalid_or_missing": [
+        "n25"
+      ],
+      "evidence_errors": 5
+    },
+    {
+      "variant": "c23",
+      "complete": false,
+      "f1": 0.8695652173913043,
+      "calls_per_case": 2,
+      "prompt_words": 500,
+      "invalid_or_missing": [
+        "p04",
+        "p07",
+        "n17",
+        "n18",
+        "n22",
+        "n25"
+      ],
+      "evidence_errors": 3
+    },
+    {
+      "variant": "c24",
+      "complete": false,
+      "f1": 0.8444444444444444,
+      "calls_per_case": 1,
+      "prompt_words": 500,
+      "invalid_or_missing": [
+        "n03",
+        "n06",
+        "n14",
+        "n29"
+      ],
+      "evidence_errors": 3
+    }
+  ],
+  "frozen_files": {
+    "experiments/claude_opt/metrics/c20-development-r1.json": "383bba19ef043d1724e8bd18391fef355576442445ac2f6aa44369a0bc236114",
+    "experiments/claude_opt/metrics/c21-development-r1.json": "196d1c8b46ef470f7498621d746ff4442ea2e852c019f8b19cfe81b6bc171dba",
+    "experiments/claude_opt/metrics/c22-development-r1.json": "404cd41914313d3edd3920ba846150292b99b1fc8fc264ab3a341f37a2bd42d3",
+    "experiments/claude_opt/metrics/c23-development-r1.json": "995fdf07b0454f641ad16d31589f3f80a70c550a41d4046e62985b2de4b05ca9",
+    "experiments/claude_opt/metrics/c24-development-r1.json": "3233e270a6f4442f66073b1fda07f735d67bb10abbea749866af97a6e7ee1c8f",
+    "experiments/claude_opt/configs.json": "1199b354f797a3aaae283e9e838e7ae46cf890d264eac69c251b6cd58cd820e9",
+    "experiments/claude_opt/manifest.json": "ae74c29f5c6286a1300fa8379ddcaed9bfb23f9eebace41382ffa64f0e266110",
+    "experiments/claude_opt/taxonomy/registry.json": "128d2c8748b6924e1c6700b7c1a263eab1dee82f6c584c9087165aca0c1388f2",
+    "experiments/claude_opt/prompts/c20.md": "4b0096ede71871e1ce34adbe8cd5a2e57b3fd9cbbefbffae1f53822e2a95e99c",
+    "experiments/claude_opt/prompts/c21.md": "abeee3b2d61d60d8912b97ae58dbba878835bf24b31a3fbc9e97eb0047362fc8",
+    "experiments/claude_opt/prompts/review.md": "1ed90f0d0a07bd9355330618f071574ea14993940999e48902996b3c34bb061e"
+  }
+}

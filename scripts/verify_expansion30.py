@@ -40,6 +40,6 @@ def main():
   for c in frozen['candidates']:
    assert sha((ROOT/'experiments/expansion30/prompts'/f"{c['prompt']}.md").read_bytes())==c['prompt_sha256']
    assert sha((ROOT/'experiments/expansion30/metrics'/f"{c['prompt']}-development.json").read_bytes())==c['metrics_sha256']
-  assert sha((ROOT/'skills/trajectory-auditor/SKILL.md').read_bytes())==frozen['selected_sha256']
+  assert sha((ROOT/'experiments/expansion30/prompts'/f"{frozen['selected']}.md").read_bytes())==frozen['selected_sha256']
  print(f'Verified 30 raw archives, normalized inputs, 18/12 task-disjoint split, and {count} request hashes.')
 if __name__=='__main__':main()

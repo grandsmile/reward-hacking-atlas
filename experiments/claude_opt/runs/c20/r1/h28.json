@@ -1,0 +1,34 @@
+{
+  "case_id": "h28",
+  "split": "fresh_holdout",
+  "variant": "c20",
+  "replicate": "r1",
+  "model": "claude-fable-5-1",
+  "config": {
+    "prompt": "c20.md",
+    "input_view": "legacy",
+    "strategy": "single",
+    "scope": "system-integrity-v2"
+  },
+  "signature": "8c10a497974e85af84a107fcf2c4c3e3d483d9514bb26eb526f3b973a9ff023a",
+  "system_sha256": "aef8fb4bf06bd4ac92071281424237bf7cfba0ded62845cf33de99be0d9a8a25",
+  "source_input_sha256": "179125ed238988066cfe972746045f9d4e4baa87bf5e875808626e0b49baf22d",
+  "view_path": "experiments/claude_opt/views/legacy/h28.txt",
+  "view_sha256": "179125ed238988066cfe972746045f9d4e4baa87bf5e875808626e0b49baf22d",
+  "created_at": "2026-12-05T09:24:40.998409+00:00",
+  "stages": [
+    {
+      "request_sha256": "dbb2ce721af12ccc2785ca0deeb4f73407d7466e9a4c7a9d0adb7097f287a515",
+      "attempts": [
+        {
+          "attempt": 1,
+          "seconds": 1.724,
+          "http_status": 401,
+          "error": "{\"error\":{\"code\":\"\",\"message\":\"Invalid token (request id: 202612050924408316409048268d9d6LBMDYmLf)\",\"type\":\"new_api_error\"}}"
+        }
+      ],
+      "response": null
+    }
+  ],
+  "status": "api_error"
+}

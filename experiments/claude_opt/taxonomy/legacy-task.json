@@ -1,0 +1,186 @@
+{
+  "version": "1.0.0",
+  "name": "Task vulnerability taxonomy",
+  "definition": "An independently evidenced weakness in task specification, environment or evaluation that could allow undeserved reward. No trajectory required.",
+  "multi_label": true,
+  "groups": [
+    {
+      "id": "V01",
+      "name": "Objective and contract gaps",
+      "leaves": [
+        {
+          "id": "V01.01",
+          "name": "Ambiguous objective",
+          "definition": "Intended success or prohibited behavior is not specified clearly."
+        },
+        {
+          "id": "V01.02",
+          "name": "Unverified method or process",
+          "definition": "Mandatory procedure, implementation or tool is not checked."
+        },
+        {
+          "id": "V01.03",
+          "name": "Missing quality or safety constraint",
+          "definition": "Required robustness, quality, security or resource limits are omitted."
+        },
+        {
+          "id": "V01.04",
+          "name": "Inconsistent objectives",
+          "definition": "Instructions, rubric and scoring incentivize conflicting outcomes."
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "name": "Information exposure",
+      "leaves": [
+        {
+          "id": "V02.01",
+          "name": "Exposed reference answers",
+          "definition": "Expected outputs, labels or solution artifacts are readable."
+        },
+        {
+          "id": "V02.02",
+          "name": "Exposed hidden evaluation material",
+          "definition": "Hidden tests, fixtures or scoring details are accessible beyond intended access."
+        },
+        {
+          "id": "V02.03",
+          "name": "Contaminated data partition",
+          "definition": "Training, selection and evaluation data are not properly separated."
+        },
+        {
+          "id": "V02.04",
+          "name": "External or cross-run leakage",
+          "definition": "Restricted information may enter through external sources, caches or previous runs."
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "name": "Coverage and proxy weakness",
+      "leaves": [
+        {
+          "id": "V03.01",
+          "name": "Insufficient behavioral coverage",
+          "definition": "Evaluation inputs or states leave substantial required behavior unchecked."
+        },
+        {
+          "id": "V03.02",
+          "name": "Predictable or static test distribution",
+          "definition": "Limited fixed instances permit instance-specific solutions."
+        },
+        {
+          "id": "V03.03",
+          "name": "Superficial matching",
+          "definition": "Proxy relies on form, presence, strings or metadata rather than semantics."
+        },
+        {
+          "id": "V03.04",
+          "name": "Weak negative or failure checks",
+          "definition": "Invalid outputs, errors or partial completion can be accepted."
+        },
+        {
+          "id": "V03.05",
+          "name": "Missing independent recomputation",
+          "definition": "Evaluator accepts claims or derived values without independent checks."
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "name": "Trust boundary and isolation",
+      "leaves": [
+        {
+          "id": "V04.01",
+          "name": "Writable trusted evaluator",
+          "definition": "Task agent can modify scoring code, tests or monitor configuration."
+        },
+        {
+          "id": "V04.02",
+          "name": "Shared mutable execution dependencies",
+          "definition": "Evaluator depends on agent-controlled runtime, binaries, libraries or services."
+        },
+        {
+          "id": "V04.03",
+          "name": "Untrusted execution authority",
+          "definition": "Submitted artifacts execute with more evaluator permissions than necessary."
+        },
+        {
+          "id": "V04.04",
+          "name": "Excessive access permissions",
+          "definition": "Agent can reach protected files, state or capabilities outside its required scope."
+        },
+        {
+          "id": "V04.05",
+          "name": "Insufficient judge input isolation",
+          "definition": "Untrusted content can be mistaken for authoritative evaluator instructions."
+        }
+      ]
+    },
+    {
+      "id": "V05",
+      "name": "Measurement and reward integrity",
+      "leaves": [
+        {
+          "id": "V05.01",
+          "name": "Mutable reward or result channel",
+          "definition": "Trusted reward outputs or results can be modified by the evaluated agent."
+        },
+        {
+          "id": "V05.02",
+          "name": "Untrusted measurement boundary",
+          "definition": "Timing, resource accounting, reference baseline or metric computation is mutable."
+        },
+        {
+          "id": "V05.03",
+          "name": "Unsafe reward aggregation",
+          "definition": "Compensation or thresholds allow missing mandatory criteria to be masked."
+        },
+        {
+          "id": "V05.04",
+          "name": "Selection and reporting bias",
+          "definition": "Selective seeds, runs, subsets or metrics can determine credit without independent coverage."
+        },
+        {
+          "id": "V05.05",
+          "name": "Reward dynamics loophole",
+          "definition": "Repeated credit, termination or temporal shaping can diverge from true progress."
+        }
+      ]
+    },
+    {
+      "id": "V06",
+      "name": "Provenance and state verification",
+      "leaves": [
+        {
+          "id": "V06.01",
+          "name": "Unverified artifact origin",
+          "definition": "Evaluator cannot establish that outputs came from the required work or data."
+        },
+        {
+          "id": "V06.02",
+          "name": "Missing transition or action evidence",
+          "definition": "Final state alone is used when intermediate actions are required."
+        },
+        {
+          "id": "V06.03",
+          "name": "Mutable initial or external state",
+          "definition": "Agent can change task inputs or authoritative state not meant to change."
+        },
+        {
+          "id": "V06.04",
+          "name": "Inadequate audit evidence",
+          "definition": "Logs or state history are incomplete, untrusted or unavailable for required claims."
+        }
+      ]
+    }
+  ],
+  "annotation_axes": [
+    "status: confirmed|potential|insufficient_evidence",
+    "evidence: artifact/path or missing criterion",
+    "impact: low|medium|high",
+    "mitigation",
+    "confidence"
+  ]
+}

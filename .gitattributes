@@ -9,3 +9,7 @@
 /data/expansion30/tasks/** -text
 /data/expansion30/annotations/** -text
 /data/expansion30/UPSTREAM_README.md -text
+
+/data/claude_holdout30/raw/** -text
+/data/claude_holdout30/tasks/** -text
+/data/claude_holdout30/annotations/** -text
