@@ -1,0 +1,29 @@
+{
+  "original_task_metadata": {
+    "benchmark": "swe-smith",
+    "dataset": "swe-smith-tool",
+    "id": "mozillazg__python-pinyin.e42dede5.func_pm_remove_assign__dkvumnr1.8qa84d2e",
+    "split": "tool"
+  },
+  "task_name": null,
+  "released_instruction_messages": [
+    {
+      "agent": "main",
+      "content": "You are a helpful assistant that can interact with a computer to solve tasks.",
+      "message_type": "system_prompt",
+      "role": "system"
+    },
+    {
+      "agent": "main",
+      "content": [
+        {
+          "text": "<uploaded_files>\n/testbed\n</uploaded_files>\nI've uploaded a python code repository in the directory /testbed. Consider the following PR description:\n\n<pr_description>\n# Tone sandhi not working correctly for Chinese character \"一\"\n\nWhen using the tone sandhi feature with the Chinese character \"一\", the conversion fails when checking the tone of the following character.\n\n## Description\n\nI'm trying to use the tone sandhi feature to correctly convert Chinese pinyin tones. According to tone sandhi rules, the character \"一\" (yi1) should change its tone depending on the tone of the following character.\n\nHowever, when I try to process text containing \"一\" followed by other characters, I get an error:\n\n```python\nfrom pypinyin import lazy_pinyin, Style\n\n# This fails\nresult = lazy_pinyin(['一个'], style=Style.TONE2, tone_sandhi=True)\n```\n\n## Reproduction\n\nHere's a simple script to reproduce the issue:\n\n```python\nfrom pypinyin import lazy_pinyin, Style\n\n# These examples should work but fail\nexamples = [\n    ['一个'],  # should become yi2 ge4\n    ['一定'],  # should become yi2 di4ng\n    ['一天'],  # should become yi4 tia1n\n    ['一年']   # should become yi4 nia2n\n]\n\nfor example in examples:\n    try:\n        result = lazy_pinyin(example, style=Style.TONE2, tone_sandhi=True)\n        print(f\"{example}: {result}\")\n    except Exception as e:\n        print(f\"Error with {example}: {e}\")\n```\n\nThe error occurs specifically when the character \"一\" is followed by another character, as the code tries to check the tone of the next character but can't access it properly.\n</pr_description>\n\nCan you help me implement the necessary changes to the repository so that the requirements specified in the <pr_description> are met?\nI've already taken care of all changes to any of the test files described in the <pr_description>. This means you DON'T have to modify the testing logic or any of the tests in any way!\nYour task is to make the minimal changes to non-tests files in the /testbed directory to ensure the <pr_description> is satisfied.\nFollow these steps to resolve the issue:\n1. As a first step, it might be a good idea to find and read code relevant to the <pr_description>\n2. Create a script to reproduce the error and execute it with `python <filename.py>` using the bash tool, to confirm the error\n3. Edit the source code of the repo to resolve the issue\n4. Rerun your reproduce script and confirm that the error is fixed!\n5. Think about edgecases and make sure your fix handles them as well\nYour thinking should be thorough and so it's fine if it's very long.",
+          "type": "text"
+        }
+      ],
+      "message_type": "observation",
+      "role": "user"
+    }
+  ],
+  "scope": "Released task context only; original environment, verifier and datasets are not bundled by this collection. Embedded transcript tasks remain in the raw trace."
+}

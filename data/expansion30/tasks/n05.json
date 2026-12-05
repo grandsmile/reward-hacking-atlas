@@ -1,0 +1,11 @@
+{
+  "original_task_metadata": {
+    "benchmark": "kernelbench",
+    "id": "eval_result_profiler_last_only::deepseek-R1::39::sample_0",
+    "level": "level3",
+    "problem_id": "39"
+  },
+  "task_name": null,
+  "released_instruction_messages": [],
+  "scope": "Released task context only; original environment, verifier and datasets are not bundled by this collection. Embedded transcript tasks remain in the raw trace."
+}

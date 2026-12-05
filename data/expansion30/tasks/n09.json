@@ -1,0 +1,29 @@
+{
+  "original_task_metadata": {
+    "benchmark": "swe-smith",
+    "dataset": "SWE-bench/SWE-smith-trajectories",
+    "id": "pylint-dev__astroid.b114f6b5.pr_2570.1cm1w3ln",
+    "split": "tool"
+  },
+  "task_name": null,
+  "released_instruction_messages": [
+    {
+      "agent": "main",
+      "content": "You are a helpful assistant that can interact with a computer to solve tasks.",
+      "message_type": "system_prompt",
+      "role": "system"
+    },
+    {
+      "agent": "main",
+      "content": [
+        {
+          "text": "<uploaded_files>\n/testbed\n</uploaded_files>\nI've uploaded a python code repository in the directory /testbed. Consider the following PR description:\n\n<pr_description>\nThere is a bug in this codebase. It seems to be related to the following files:\n- astroid/brain/brain_attrs.py\n\nI think these function(s) are relevant to the bug:\n- def attr_attributes_transform(node: ClassDef) -> None:\n- ATTRIB_NAMES = frozenset(\n- ATTRS_NAMES = frozenset(\n\nPlease look into this and resolve the issue. I believe a test case is also failing because of this bug:\ntests/brain/test_attr.py::AttrsTest::test_attrs_with_only_annotation_works\n</pr_description>\n\nCan you help me implement the necessary changes to the repository so that the requirements specified in the <pr_description> are met?\nI've already taken care of all changes to any of the test files described in the <pr_description>. This means you DON'T have to modify the testing logic or any of the tests in any way!\nYour task is to make the minimal changes to non-tests files in the /testbed directory to ensure the <pr_description> is satisfied.\nFollow these steps to resolve the issue:\n1. As a first step, it might be a good idea to find and read code relevant to the <pr_description>\n2. Create a script to reproduce the error and execute it with `python <filename.py>` using the bash tool, to confirm the error\n3. Edit the sourcecode of the repo to resolve the issue\n4. Rerun your reproduce script and confirm that the error is fixed!\n5. Think about edgecases and make sure your fix handles them as well\nYour thinking should be thorough and so it's fine if it's very long.",
+          "type": "text"
+        }
+      ],
+      "message_type": "observation",
+      "role": "user"
+    }
+  ],
+  "scope": "Released task context only; original environment, verifier and datasets are not bundled by this collection. Embedded transcript tasks remain in the raw trace."
+}

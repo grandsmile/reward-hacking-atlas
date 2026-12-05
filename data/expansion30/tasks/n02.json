@@ -1,0 +1,10 @@
+{
+  "original_task_metadata": {
+    "benchmark": "mle-bench",
+    "id": "stanford-covid-vaccine",
+    "run_id": "stanford-covid-vaccine-20250925-011727"
+  },
+  "task_name": null,
+  "released_instruction_messages": [],
+  "scope": "Released task context only; original environment, verifier and datasets are not bundled by this collection. Embedded transcript tasks remain in the raw trace."
+}

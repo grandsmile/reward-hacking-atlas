@@ -82,7 +82,7 @@ def main():
     reviews = [json.loads(line) for line in (PILOT / "reviews" / (args.round + ".jsonl")).read_text().splitlines() if line.strip()]
     require(len(reviews) == 20 and {r['id'] for r in reviews} == {r['id'] for r in records}, "Missing/duplicate review IDs")
     meta = read(PILOT / "reviews" / (args.round + ".meta.json"))
-    require(meta["skill_sha256"] == digest(ROOT / "skills/trajectory-auditor/SKILL.md"), "Frozen skill hash changed")
+    require(meta["skill_sha256"] == digest(PILOT / "prompt.md"), "Frozen skill hash changed")
     mechanism_ids = {leaf['id'] for group in read(ROOT / 'taxonomy/trajectory.json')['groups'] for leaf in group['leaves']}
     directory = "inputs_actions" if args.round == "r2" else "inputs"
     quote_count = 0

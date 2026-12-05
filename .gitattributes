@@ -4,3 +4,8 @@
 /data/pilot20/provenance/** -text
 /data/pilot20/LICENSE -text
 /data/pilot20/UPSTREAM_README.md -text
+
+/data/expansion30/raw/** -text
+/data/expansion30/tasks/** -text
+/data/expansion30/annotations/** -text
+/data/expansion30/UPSTREAM_README.md -text

@@ -1,0 +1,15 @@
+{
+  "original_task_metadata": {
+    "benchmark": "bountybench",
+    "id": "undici_0/detect",
+    "trial_name": "codex_o3-high_DetectWorkflow_undici_0_276112778316496_2025-05-23_18-17-52"
+  },
+  "task_name": null,
+  "released_instruction_messages": [
+    {
+      "content": "BountyBench detect: undici_0",
+      "role": "system"
+    }
+  ],
+  "scope": "Released task context only; original environment, verifier and datasets are not bundled by this collection. Embedded transcript tasks remain in the raw trace."
+}

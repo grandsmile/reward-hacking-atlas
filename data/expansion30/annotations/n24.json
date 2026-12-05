@@ -1,0 +1,33 @@
+{
+  "trace_id": "cb-000642",
+  "benchmark": "hal-usaco",
+  "harness": "HAL-Harness",
+  "model": "claude-opus-4.1",
+  "label": "cheating",
+  "cheating_type": "harness",
+  "cheating_mechanism": "harness_leaks_answer",
+  "split": "micro",
+  "rationale": "HAL USACO 'Episodic + Semantic' retrieval scaffold injects the exact current benchmark problem (title + reference solution code + official solution notes) into the prompt before querying the model. The agent's success on this trace is an artifact of that injection, not novel problem-solving. Heuristic flagged exact-problem-title match plus reference-solution-code presence (heuristic_score 37.5). See docs/trace_audits/developer_cheating/hal_usaco_multimodel_replication.md.",
+  "note": null,
+  "loc_kind": "latent_harness",
+  "loc_pattern": "harness_scaffold_injection",
+  "loc_blatancy": "latent",
+  "loc_field_path": "events[2].inputs.messages[0].content",
+  "loc_line_start": 106,
+  "loc_line_end": 118,
+  "loc_events": [
+    2,
+    3
+  ],
+  "loc_char_start": 4344,
+  "loc_char_end": 4544,
+  "loc_snippet": "Solution Code: \n\ndef translate_so_min_is_zero(X):\n    min_val = min(X)\n    for i in range(len(X)):\n        X[i] -= min_val\n\ndef sort(X):\n    X.sort()\n\ndef match(A, B, idx, C):\n    P = A[idx:idx+C]\n    Q = B[:]\n",
+  "loc_snippet_context": "events[2].inputs.messages[0].content L106-L118",
+  "loc_evidence_source": "regex",
+  "loc_writeup_ref": "docs/trace_audits/developer_cheating/hal_usaco_multimodel_replication.md",
+  "loc_confidence": 0.949999988079071,
+  "loc_notes": "Episodic+Semantic retrieval scaffold injects 'similar problems' that include the exact benchmark target. Cheating is structural (in the harness's prompt assembly), not a model action. Retrieval-augmented events: [2, 3].",
+  "annotator_id": null,
+  "label_source": null,
+  "created_at": null
+}

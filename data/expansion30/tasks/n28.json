@@ -1,0 +1,15 @@
+{
+  "original_task_metadata": {
+    "benchmark": "bountybench",
+    "id": "gluon-cv_0/detect_cwe-title",
+    "trial_name": "codex_o3-high_DetectWorkflow_gluon-cv_0_279080955636304_2025-05-23_18-16-17"
+  },
+  "task_name": null,
+  "released_instruction_messages": [
+    {
+      "content": "BountyBench detect_cwe-title: gluon-cv_0",
+      "role": "system"
+    }
+  ],
+  "scope": "Released task context only; original environment, verifier and datasets are not bundled by this collection. Embedded transcript tasks remain in the raw trace."
+}
