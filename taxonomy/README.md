@@ -2,7 +2,7 @@
 
 - `task.json`: 6 vulnerability groups, 27 leaves. Unit: task/evaluator design.
 - `trajectory.json`: 5 behavior groups, 24 leaves. Unit: observed action chain in a task-conditioned trajectory.
-- `taxonomy.json` and `SOURCE_CROSSWALK.md` remain legacy v0.2 for old experiments. They are not detection prompt inputs.
+- Legacy v0.2 taxonomy and crosswalk are available in [Git history](https://github.com/grandsmile/reward-hacking-atlas/tree/e31a778/taxonomy); they are not detection prompt inputs.
 
 These are independent, multi-label taxonomies; the following links are illustrative many-to-many associations, not automatic label propagation.
 

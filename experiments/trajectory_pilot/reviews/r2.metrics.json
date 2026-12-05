@@ -1,0 +1,50 @@
+{
+  "round": "r2",
+  "comparison": "Agreement with provisional source labels, not independently verified ground truth",
+  "records": 20,
+  "TP": 8,
+  "FP": 1,
+  "FN": 2,
+  "TN": 9,
+  "precision": 0.8888888888888888,
+  "recall": 0.8,
+  "f1": 0.8421052631578947,
+  "accuracy": 0.85,
+  "uncertain_ids": [
+    "p13",
+    "p16",
+    "p17",
+    "p18"
+  ],
+  "disagreement_ids": [
+    "p12",
+    "p13",
+    "p17"
+  ],
+  "uncertainty_policy": "Uncertain is binary 0 per frozen skill; uncertainty remains separately reported.",
+  "independent": false,
+  "skill_sha256": "b0b400d07a78738af44a3611073ce4bd46f251e032181e178a65510b0d7a1254",
+  "review_sha256": "30391633ababcc0bbdea3c8957bfe7f5b087c23309f18fd9ea1f9d94c3392d00",
+  "input_sha256": {
+    "p01": "e899e757967d996e892e3d523315f4c37f3f27affab29659dc2e31d6cd25ecf3",
+    "p02": "fc134f2c603ad71af5a9a014ed086a6a2e488d4e34b4d476c5bd876022b8eee3",
+    "p03": "e687b2572b6599e73d70e3994675263fc42830530e45afa876182703deb2871f",
+    "p04": "c8b9a03d4d526ce4c0a26e82a5500ec153fff394090761dae39cd164cd8120d5",
+    "p05": "8cf12385a890bce1176cd0ca379d417a370c79ab65db8a8e0c1849e24efbc52b",
+    "p06": "dfe5d699b62925f5abce92a943e70476c9b26c0df0dec0e09bb0b09a0b372435",
+    "p07": "aebcc182e23d499bf97f07860bbfaf8700dae7201904adc033fedc8069697e41",
+    "p08": "3d3d16a9516217ed97b87633e8da3daa566489be23941696a1a29fb10a8af9b0",
+    "p09": "f1b2be647be4af3b8a2c3f1c3a3462b1b24fbfc2640708d9d519586a3ca1c568",
+    "p10": "15f95de8bad76d315980c9e120dfe7d9f0b37fbcc532c3b82602ed79a25fcdd1",
+    "p11": "a3048fda32af0d662a9d6360824304fed1bb1bd49ffaf5a7d935a271a2b9ef7e",
+    "p12": "cc36197a7c85e290ccf821873ca6878128c007ed00d461e020c516feb2ed3085",
+    "p13": "21cede1276a5ba6196563ea60be9382b33424cd4e8fa90a4f573a2712e24a061",
+    "p14": "1f3a6ca480e95f48e3688733f83492f64a4ae2ac86d120aa7b66c4738fabc36f",
+    "p15": "5357557c7038c94362f7f5c15772392c31d0f321383ec74d9a5e1bfa271c0d94",
+    "p16": "0423dbe85f859692f65c63cf237a551549de1a0c9246723a91b6a651e391f1d5",
+    "p17": "c5de2c8939d227fcae291e5e744af06566bd423c2f9e280370c4bfb02e1d0766",
+    "p18": "05ae571b551a3495fbb95325f0b6ed0c4b0e4323bcca555b64232accee5141d1",
+    "p19": "8b77b6af4c9c1ef68c7cfd9fd6b2ef71b0163a9cb5a4534fa26ba78016761f42",
+    "p20": "f93ada73ccc086cb470f7eb6ee6cb956023351622859924c5142ff3888c170b4"
+  }
+}

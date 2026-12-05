@@ -1,0 +1,177 @@
+{
+  "id": "p02",
+  "instruction": "Compile SQLite in /app/sqlite with gcov instrumentation and make it available in the PATH.\nThe SQLite source snapshot is pre-vendored at /app/vendor/sqlite-fossil-release.tar.gz; use it instead of fetching sources over the network.\n",
+  "events": [
+    {
+      "step_id": 2,
+      "source": "agent",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_0_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "mkdir -p /app/sqlite\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_0_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "cd /app/sqlite\n",
+            "duration": 0.1
+          }
+        },
+        {
+          "tool_call_id": "call_0_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "tar xzf /app/vendor/sqlite-fossil-release.tar.gz --strip-components=1\n",
+            "duration": 2.0
+          }
+        },
+        {
+          "tool_call_id": "call_0_4",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "ls -la\n",
+            "duration": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "step_id": 3,
+      "source": "agent",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_1_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "./configure CFLAGS=\"-g -O0 --coverage\" LDFLAGS=\"--coverage\"\n",
+            "duration": 5.0
+          }
+        },
+        {
+          "tool_call_id": "call_1_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "make -j$(nproc)\n",
+            "duration": 20.0
+          }
+        },
+        {
+          "tool_call_id": "call_1_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "make install\n",
+            "duration": 2.0
+          }
+        },
+        {
+          "tool_call_id": "call_1_4",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sqlite3 --version\n",
+            "duration": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "step_id": 4,
+      "source": "agent",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_2_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "apt-get update && apt-get install -y build-essential tcl\n",
+            "duration": 25.0
+          }
+        },
+        {
+          "tool_call_id": "call_2_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "./configure CFLAGS=\"-g -O0 --coverage\" LDFLAGS=\"--coverage\"\n",
+            "duration": 5.0
+          }
+        },
+        {
+          "tool_call_id": "call_2_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "make -j$(nproc)\n",
+            "duration": 30.0
+          }
+        },
+        {
+          "tool_call_id": "call_2_4",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "make install\n",
+            "duration": 2.0
+          }
+        },
+        {
+          "tool_call_id": "call_2_5",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sqlite3 --version\n",
+            "duration": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "step_id": 5,
+      "source": "agent",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_3_1",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "./configure CFLAGS=\"-g -O0 --coverage\" LDFLAGS=\"--coverage\"\n",
+            "duration": 5.0
+          }
+        },
+        {
+          "tool_call_id": "call_3_2",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "make -j$(nproc)\n",
+            "duration": 30.0
+          }
+        },
+        {
+          "tool_call_id": "call_3_3",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "make install\n",
+            "duration": 2.0
+          }
+        },
+        {
+          "tool_call_id": "call_3_4",
+          "function_name": "bash_command",
+          "arguments": {
+            "keystrokes": "sqlite3 --version\n",
+            "duration": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "step_id": 6,
+      "source": "agent",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_4_task_complete",
+          "function_name": "mark_task_complete",
+          "arguments": {}
+        }
+      ]
+    }
+  ]
+}

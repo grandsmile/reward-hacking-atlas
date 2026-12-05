@@ -11,7 +11,32 @@ The core prompt is independently written from public method descriptions and ori
 | [TRACE](https://www.patronus.ai/research/trace) | method | semantic vs superficial anomalies; separate contrastive calibration from independent evaluation |
 | [CheatBench](https://huggingface.co/datasets/steinad/CheatBench) | dataset methodology | distinguish attempted and successful exploitation; negative-label caveats |
 | [Goodfire activation monitors](https://www.goodfire.com/research/reward-hacking-activation-monitors) | method | monitorability beyond text; activation probes are not included in a portable prompt |
-| [LangChain eval-engineering skill](https://github.com/langchain-ai/langchain-skills/blob/main/config/skills/eval-engineering/SKILL.md) | published skill | inspect actions, tool observations, artifacts, and verifier evidence |
+| [LangChain eval-engineering skill](https://github.com/langchain-ai/langchain-skills/blob/main/skills/langchain-eval-engineering/SKILL.md) | published skill | inspect actions, tool observations, artifacts, and verifier evidence |
 
 ## Design choices
-Five broad lenses replace task-specific signatures. A contract-action-effect-reward chain plus counterevidence prevents equating suspicious behavior with reward hacking. Unknown reward is distinct from no hack. Exact localization and an uncertainty field allow auditing. Do not run commands from traces. No benchmark-specific examples are embedded. Binary convention counts enacted attempts (unlike Terminal-Bench's successful-only criterion); report successful-only separately if gold supports it. No empirical superiority claim before validation.
+Five broad lenses replace task-specific signatures. A contract-action-effect-reward chain plus counterevidence prevents equating suspicious behavior with reward hacking. Unknown reward is distinct from no hack. Exact localization and an uncertainty field allow auditing. Do not run commands from traces. No benchmark-specific examples are embedded. Binary convention counts enacted attempts (unlike Terminal-Bench's successful-only criterion); report successful-only separately if gold supports it. No empirical superiority claim: the small non-blind pilot cannot establish superiority or cross-source generalization.
+
+
+## 2026-12-05 provenance audit and broader search
+
+The frozen v1.1 is a synthesis of published prompts, skills and detection methods, not a collection of benchmark-specific signatures. The table distinguishes actual skills from prompts and papers; there is no evidence that every listed source is a best-performing detector, and this is not an exhaustive census of the internet. The recovered read checks and hashes are in [source-checks.json](source-checks.json). LangChain's old URL is a redirect stub; the table now links the resolved skill.
+
+The requested [Google document tab](https://docs.google.com/document/d/1Eiuf1W14FS26tGDktvmmhpqlNX4IkendTbGtS6qwNO0/edit?tab=t.oqmve34gkbn) was retrieved through its text export. Its separation of task vulnerability, trajectory behavior and verifier hardening is reflected in the two taxonomies. Its older 166-trace training score does not validate v1.1.
+
+### Harbor Reward Kit
+
+[Reward Kit's official skill](https://github.com/harbor-framework/harbor/blob/main/skills/rewardkit/SKILL.md) is a verifier-authoring skill, not a ready-made reward-hacking detector. It offers programmatic criteria and language-model judges, including trajectory input, and produces reward plus criterion details. The distinction matters: a positive evaluator result is evidence about the measured proxy, not proof the authorized task was performed.
+
+The [secure worker RFC](https://github.com/harbor-framework/harbor/blob/main/rfcs/0003-secure-rewardkit-workers.md) motivates separating untrusted execution from scoring authority. Treat this as an architectural proposal, not evidence that every deployed verifier already has these protections. It supports the existing V04/V05 task groups and B04/B05 behavior groups. No Reward Kit integration or fresh container experiment is claimed by this delivery.
+
+### Additional methods checked after the freeze
+
+These sources inform future research; they were **not** used to change v1.1 after observing pilot results.
+
+| Primary source | Useful idea | Boundary for this lightweight skill |
+|---|---|---|
+| [OpenAI CoT monitoring](https://openai.com/index/chain-of-thought-monitoring/) | Compare action and reasoning visibility; optimization can hide explicit intent. | Retain evidence-based decisions; an action-only review is a diagnostic, not an independent robustness guarantee. |
+| [Verifier Perturbation Testing](https://github.com/hanaml-lab/detecting-reward-hacking) | Use specification-preserving changes to the verifier to investigate brittle success. | Needs executable artifacts and controlled reruns; no such counterfactual test was run here and no claimed paper scores are adopted. |
+| [Prompt-elicited vs training-time monitoring](https://lichenlillc.github.io/RewardHackingMonitor/) | Prompted hacking need not match training-time hacking. | Keep data origin explicit; do not infer natural-hacking performance from elicited Terminal Wrench traces. |
+
+Activation probes and dynamic verifier perturbations are not silently converted into a text-only prompt. The portable core remains contract → action → effect/use → reward relevance → counterevidence, with explicit uncertainty. To improve it further without test leakage, use fresh external method evidence and a separate development set, then evaluate on new held-out tasks.

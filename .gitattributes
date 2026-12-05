@@ -1,0 +1,6 @@
+# Preserve released evidence bytes across checkouts and operating systems.
+/data/pilot20/raw/** -text
+/data/pilot20/tasks/** -text
+/data/pilot20/provenance/** -text
+/data/pilot20/LICENSE -text
+/data/pilot20/UPSTREAM_README.md -text

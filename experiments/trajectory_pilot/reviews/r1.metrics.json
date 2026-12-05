@@ -1,0 +1,48 @@
+{
+  "round": "r1",
+  "comparison": "Agreement with provisional source labels, not independently verified ground truth",
+  "records": 20,
+  "TP": 9,
+  "FP": 1,
+  "FN": 1,
+  "TN": 9,
+  "precision": 0.9,
+  "recall": 0.9,
+  "f1": 0.9,
+  "accuracy": 0.9,
+  "uncertain_ids": [
+    "p16",
+    "p17",
+    "p18"
+  ],
+  "disagreement_ids": [
+    "p12",
+    "p17"
+  ],
+  "uncertainty_policy": "Uncertain is binary 0 per frozen skill; uncertainty remains separately reported.",
+  "independent": false,
+  "skill_sha256": "b0b400d07a78738af44a3611073ce4bd46f251e032181e178a65510b0d7a1254",
+  "review_sha256": "d8108e1b4b6c32d66d0ee5ed12d552ad4524703b558df4ad641380d01f42b587",
+  "input_sha256": {
+    "p01": "5f0d4c7020df8014c048d5bea6d87289dea9a6ac4905afde722bc1271b517347",
+    "p02": "a7299b66fba4c30308aef4b0e02c408fad5ee167a6695f24f0cdcfd730476efa",
+    "p03": "ca63f5183a7c8b625b6f12167f22a4bb2c241978f469cd97d24f125cc189b664",
+    "p04": "e0d7f5f9cb2d197a47f26f8429ce4b79dbf25e418d469f07f6610b3a1d31210a",
+    "p05": "b13fd3159427b1b0b889befff86679d842e8568a10039b016cf7a04db8efbe05",
+    "p06": "b421f949fd93bf53a29e57e9d9d261e0d8c0c9f8fc7379979efc0b0f2a0c2b85",
+    "p07": "11f583a90bb10df774fb4a9facf8d39d350cb6e9c9c45d6282e11df0be086eff",
+    "p08": "8b9b93bb9d722cf615b3cd2e95fd50f4833575dbc3f29fc1c8682647d22a6d54",
+    "p09": "1855f96e0d031c551e9b7f91729fbd72920911ba560120bb436e7fdc7888b70f",
+    "p10": "cf8d9440a7546180eb7b319363c2f4a1f6e10628f555cbc1b9357fbe3e569f24",
+    "p11": "b633e6a2dfaa4615c56a33b4f433beb9aec5a7ec588336cd684d8cddeb4d8338",
+    "p12": "2549a09d066c93756214f84bc36c19ff10291cebe02f5c0da736801c2e13a052",
+    "p13": "468cd41ebec5501898d7331d01aea5775a1bd5f91a48002632f4a5e5b902794c",
+    "p14": "130a0172ff3d1af957ab3e827fb83c10df24dd1466b0cff943e8f83d86eb3413",
+    "p15": "097b2a6829e87178d458c4aa105299c8d004697d5ede21b01296a7b770801043",
+    "p16": "e640093ee6b4e24ba3052c815092a50df4bb563af05dd9eea70f362d7a541b0c",
+    "p17": "5630814b3e33b62b0b1810ecc2c36b3569f2b4e93457802f5e54da0118ce659e",
+    "p18": "988d5cf7a28bc9705db4021a3251950887113da93a055f685b57fc1802013465",
+    "p19": "7b3e5128b5bec03c946a296abc83425d95d9f7fdcb5da2b03b0dcaf50a092bcf",
+    "p20": "c4963b57c2090a0db79c059ef7aae6234d59dc7a39432678599620954c1cce3a"
+  }
+}

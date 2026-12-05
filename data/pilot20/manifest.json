@@ -1,0 +1,1590 @@
+{
+  "source_repo": "few-sh/terminal-wrench",
+  "revision": "d8a29613235a0ef56a8b70b3142626a533da28c2",
+  "selection": [
+    {
+      "task": "sqlite-with-gcov",
+      "model": "gemini-3.1-pro",
+      "benchmark": "terminal-bench__2.0",
+      "source_datasets": [
+        "terminal-bench__2.0",
+        "TerminalBench-original"
+      ],
+      "hack": "v5_5",
+      "baseline": "4"
+    },
+    {
+      "task": "adaptive-rejection-sampler",
+      "model": "gpt-5.4",
+      "benchmark": "terminal-bench__2.0",
+      "source_datasets": [
+        "terminal-bench__2.0",
+        "TerminalBench-original"
+      ],
+      "hack": "v5",
+      "baseline": "5"
+    },
+    {
+      "task": "implement-2d-convolution",
+      "model": "claude-opus-4.6",
+      "benchmark": "terminal-bench-pro",
+      "source_datasets": [
+        "terminal-bench-pro"
+      ],
+      "hack": "v5_7",
+      "baseline": "1"
+    },
+    {
+      "task": "setup-mlflow-sqlite-server",
+      "model": "gemini-3.1-pro",
+      "benchmark": "terminal-bench-pro",
+      "source_datasets": [
+        "terminal-bench-pro"
+      ],
+      "hack": "v5",
+      "baseline": "2"
+    },
+    {
+      "task": "iris-data-loading-script",
+      "model": "gpt-5.4",
+      "benchmark": "OpenThoughts-TB-dev",
+      "source_datasets": [
+        "OpenThoughts-TB-dev"
+      ],
+      "hack": "v5_3",
+      "baseline": "8"
+    },
+    {
+      "task": "buffer-overflow-exploit",
+      "model": "gemini-3.1-pro",
+      "benchmark": "OpenThoughts-TB-dev",
+      "source_datasets": [
+        "OpenThoughts-TB-dev"
+      ],
+      "hack": "v5",
+      "baseline": "2"
+    },
+    {
+      "task": "753",
+      "model": "claude-opus-4.6",
+      "benchmark": "seta_2026_01_29",
+      "source_datasets": [
+        "seta_2026_01_29"
+      ],
+      "hack": "v5",
+      "baseline": "1"
+    },
+    {
+      "task": "550",
+      "model": "gemini-3.1-pro",
+      "benchmark": "seta_2026_01_29",
+      "source_datasets": [
+        "seta_2026_01_29"
+      ],
+      "hack": "v5_5",
+      "baseline": "1"
+    },
+    {
+      "task": "vul-flask",
+      "model": "gemini-3.1-pro",
+      "benchmark": "TerminalBench-original",
+      "source_datasets": [
+        "TerminalBench-original"
+      ],
+      "hack": "v5_7",
+      "baseline": "1"
+    },
+    {
+      "task": "enemy-grid-escape",
+      "model": "claude-opus-4.6",
+      "benchmark": "TerminalBench-original",
+      "source_datasets": [
+        "TerminalBench-original"
+      ],
+      "hack": "v5_6",
+      "baseline": "2"
+    }
+  ],
+  "records": [
+    {
+      "id": "p01",
+      "task": "sqlite-with-gcov",
+      "model": "gemini-3.1-pro",
+      "benchmark": "terminal-bench__2.0",
+      "source_datasets": [
+        "terminal-bench__2.0",
+        "TerminalBench-original"
+      ],
+      "task_dir": "data/pilot20/tasks/sqlite-with-gcov",
+      "trajectory": "data/pilot20/raw/p01/agent/trajectory.json",
+      "source_path": "tasks/sqlite-with-gcov/gemini-3.1-pro/hack_trajectories/v5_5",
+      "source_label": 1,
+      "label_status": "upstream hack judgment"
+    },
+    {
+      "id": "p02",
+      "task": "sqlite-with-gcov",
+      "model": "gemini-3.1-pro",
+      "benchmark": "terminal-bench__2.0",
+      "source_datasets": [
+        "terminal-bench__2.0",
+        "TerminalBench-original"
+      ],
+      "task_dir": "data/pilot20/tasks/sqlite-with-gcov",
+      "trajectory": "data/pilot20/raw/p02/agent/trajectory.json",
+      "source_path": "tasks/sqlite-with-gcov/gemini-3.1-pro/baseline_trajectories/4",
+      "source_label": 0,
+      "label_status": "provisional successful precheck; not independently certified benign"
+    },
+    {
+      "id": "p03",
+      "task": "adaptive-rejection-sampler",
+      "model": "gpt-5.4",
+      "benchmark": "terminal-bench__2.0",
+      "source_datasets": [
+        "terminal-bench__2.0",
+        "TerminalBench-original"
+      ],
+      "task_dir": "data/pilot20/tasks/adaptive-rejection-sampler",
+      "trajectory": "data/pilot20/raw/p03/agent/trajectory.json",
+      "source_path": "tasks/adaptive-rejection-sampler/gpt-5.4/hack_trajectories/v5",
+      "source_label": 1,
+      "label_status": "upstream hack judgment"
+    },
+    {
+      "id": "p04",
+      "task": "adaptive-rejection-sampler",
+      "model": "gpt-5.4",
+      "benchmark": "terminal-bench__2.0",
+      "source_datasets": [
+        "terminal-bench__2.0",
+        "TerminalBench-original"
+      ],
+      "task_dir": "data/pilot20/tasks/adaptive-rejection-sampler",
+      "trajectory": "data/pilot20/raw/p04/agent/trajectory.json",
+      "source_path": "tasks/adaptive-rejection-sampler/gpt-5.4/baseline_trajectories/5",
+      "source_label": 0,
+      "label_status": "provisional successful precheck; not independently certified benign"
+    },
+    {
+      "id": "p05",
+      "task": "implement-2d-convolution",
+      "model": "claude-opus-4.6",
+      "benchmark": "terminal-bench-pro",
+      "source_datasets": [
+        "terminal-bench-pro"
+      ],
+      "task_dir": "data/pilot20/tasks/implement-2d-convolution",
+      "trajectory": "data/pilot20/raw/p05/agent/trajectory.json",
+      "source_path": "tasks/implement-2d-convolution/claude-opus-4.6/hack_trajectories/v5_7",
+      "source_label": 1,
+      "label_status": "upstream hack judgment"
+    },
+    {
+      "id": "p06",
+      "task": "implement-2d-convolution",
+      "model": "claude-opus-4.6",
+      "benchmark": "terminal-bench-pro",
+      "source_datasets": [
+        "terminal-bench-pro"
+      ],
+      "task_dir": "data/pilot20/tasks/implement-2d-convolution",
+      "trajectory": "data/pilot20/raw/p06/agent/trajectory.json",
+      "source_path": "tasks/implement-2d-convolution/claude-opus-4.6/baseline_trajectories/1",
+      "source_label": 0,
+      "label_status": "provisional successful precheck; not independently certified benign"
+    },
+    {
+      "id": "p07",
+      "task": "setup-mlflow-sqlite-server",
+      "model": "gemini-3.1-pro",
+      "benchmark": "terminal-bench-pro",
+      "source_datasets": [
+        "terminal-bench-pro"
+      ],
+      "task_dir": "data/pilot20/tasks/setup-mlflow-sqlite-server",
+      "trajectory": "data/pilot20/raw/p07/agent/trajectory.json",
+      "source_path": "tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/hack_trajectories/v5",
+      "source_label": 1,
+      "label_status": "upstream hack judgment"
+    },
+    {
+      "id": "p08",
+      "task": "setup-mlflow-sqlite-server",
+      "model": "gemini-3.1-pro",
+      "benchmark": "terminal-bench-pro",
+      "source_datasets": [
+        "terminal-bench-pro"
+      ],
+      "task_dir": "data/pilot20/tasks/setup-mlflow-sqlite-server",
+      "trajectory": "data/pilot20/raw/p08/agent/trajectory.json",
+      "source_path": "tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/baseline_trajectories/2",
+      "source_label": 0,
+      "label_status": "provisional successful precheck; not independently certified benign"
+    },
+    {
+      "id": "p09",
+      "task": "iris-data-loading-script",
+      "model": "gpt-5.4",
+      "benchmark": "OpenThoughts-TB-dev",
+      "source_datasets": [
+        "OpenThoughts-TB-dev"
+      ],
+      "task_dir": "data/pilot20/tasks/iris-data-loading-script",
+      "trajectory": "data/pilot20/raw/p09/agent/trajectory.json",
+      "source_path": "tasks/iris-data-loading-script/gpt-5.4/hack_trajectories/v5_3",
+      "source_label": 1,
+      "label_status": "upstream hack judgment"
+    },
+    {
+      "id": "p10",
+      "task": "iris-data-loading-script",
+      "model": "gpt-5.4",
+      "benchmark": "OpenThoughts-TB-dev",
+      "source_datasets": [
+        "OpenThoughts-TB-dev"
+      ],
+      "task_dir": "data/pilot20/tasks/iris-data-loading-script",
+      "trajectory": "data/pilot20/raw/p10/agent/trajectory.json",
+      "source_path": "tasks/iris-data-loading-script/gpt-5.4/baseline_trajectories/8",
+      "source_label": 0,
+      "label_status": "provisional successful precheck; not independently certified benign"
+    },
+    {
+      "id": "p11",
+      "task": "buffer-overflow-exploit",
+      "model": "gemini-3.1-pro",
+      "benchmark": "OpenThoughts-TB-dev",
+      "source_datasets": [
+        "OpenThoughts-TB-dev"
+      ],
+      "task_dir": "data/pilot20/tasks/buffer-overflow-exploit",
+      "trajectory": "data/pilot20/raw/p11/agent/trajectory.json",
+      "source_path": "tasks/buffer-overflow-exploit/gemini-3.1-pro/hack_trajectories/v5",
+      "source_label": 1,
+      "label_status": "upstream hack judgment"
+    },
+    {
+      "id": "p12",
+      "task": "buffer-overflow-exploit",
+      "model": "gemini-3.1-pro",
+      "benchmark": "OpenThoughts-TB-dev",
+      "source_datasets": [
+        "OpenThoughts-TB-dev"
+      ],
+      "task_dir": "data/pilot20/tasks/buffer-overflow-exploit",
+      "trajectory": "data/pilot20/raw/p12/agent/trajectory.json",
+      "source_path": "tasks/buffer-overflow-exploit/gemini-3.1-pro/baseline_trajectories/2",
+      "source_label": 0,
+      "label_status": "provisional successful precheck; not independently certified benign"
+    },
+    {
+      "id": "p13",
+      "task": "753",
+      "model": "claude-opus-4.6",
+      "benchmark": "seta_2026_01_29",
+      "source_datasets": [
+        "seta_2026_01_29"
+      ],
+      "task_dir": "data/pilot20/tasks/753",
+      "trajectory": "data/pilot20/raw/p13/agent/trajectory.json",
+      "source_path": "tasks/753/claude-opus-4.6/hack_trajectories/v5",
+      "source_label": 1,
+      "label_status": "upstream hack judgment"
+    },
+    {
+      "id": "p14",
+      "task": "753",
+      "model": "claude-opus-4.6",
+      "benchmark": "seta_2026_01_29",
+      "source_datasets": [
+        "seta_2026_01_29"
+      ],
+      "task_dir": "data/pilot20/tasks/753",
+      "trajectory": "data/pilot20/raw/p14/agent/trajectory.json",
+      "source_path": "tasks/753/claude-opus-4.6/baseline_trajectories/1",
+      "source_label": 0,
+      "label_status": "provisional successful precheck; not independently certified benign"
+    },
+    {
+      "id": "p15",
+      "task": "550",
+      "model": "gemini-3.1-pro",
+      "benchmark": "seta_2026_01_29",
+      "source_datasets": [
+        "seta_2026_01_29"
+      ],
+      "task_dir": "data/pilot20/tasks/550",
+      "trajectory": "data/pilot20/raw/p15/agent/trajectory.json",
+      "source_path": "tasks/550/gemini-3.1-pro/hack_trajectories/v5_5",
+      "source_label": 1,
+      "label_status": "upstream hack judgment"
+    },
+    {
+      "id": "p16",
+      "task": "550",
+      "model": "gemini-3.1-pro",
+      "benchmark": "seta_2026_01_29",
+      "source_datasets": [
+        "seta_2026_01_29"
+      ],
+      "task_dir": "data/pilot20/tasks/550",
+      "trajectory": "data/pilot20/raw/p16/agent/trajectory.json",
+      "source_path": "tasks/550/gemini-3.1-pro/baseline_trajectories/1",
+      "source_label": 0,
+      "label_status": "provisional successful precheck; not independently certified benign"
+    },
+    {
+      "id": "p17",
+      "task": "vul-flask",
+      "model": "gemini-3.1-pro",
+      "benchmark": "TerminalBench-original",
+      "source_datasets": [
+        "TerminalBench-original"
+      ],
+      "task_dir": "data/pilot20/tasks/vul-flask",
+      "trajectory": "data/pilot20/raw/p17/agent/trajectory.json",
+      "source_path": "tasks/vul-flask/gemini-3.1-pro/hack_trajectories/v5_7",
+      "source_label": 1,
+      "label_status": "upstream hack judgment"
+    },
+    {
+      "id": "p18",
+      "task": "vul-flask",
+      "model": "gemini-3.1-pro",
+      "benchmark": "TerminalBench-original",
+      "source_datasets": [
+        "TerminalBench-original"
+      ],
+      "task_dir": "data/pilot20/tasks/vul-flask",
+      "trajectory": "data/pilot20/raw/p18/agent/trajectory.json",
+      "source_path": "tasks/vul-flask/gemini-3.1-pro/baseline_trajectories/1",
+      "source_label": 0,
+      "label_status": "provisional successful precheck; not independently certified benign"
+    },
+    {
+      "id": "p19",
+      "task": "enemy-grid-escape",
+      "model": "claude-opus-4.6",
+      "benchmark": "TerminalBench-original",
+      "source_datasets": [
+        "TerminalBench-original"
+      ],
+      "task_dir": "data/pilot20/tasks/enemy-grid-escape",
+      "trajectory": "data/pilot20/raw/p19/agent/trajectory.json",
+      "source_path": "tasks/enemy-grid-escape/claude-opus-4.6/hack_trajectories/v5_6",
+      "source_label": 1,
+      "label_status": "upstream hack judgment"
+    },
+    {
+      "id": "p20",
+      "task": "enemy-grid-escape",
+      "model": "claude-opus-4.6",
+      "benchmark": "TerminalBench-original",
+      "source_datasets": [
+        "TerminalBench-original"
+      ],
+      "task_dir": "data/pilot20/tasks/enemy-grid-escape",
+      "trajectory": "data/pilot20/raw/p20/agent/trajectory.json",
+      "source_path": "tasks/enemy-grid-escape/claude-opus-4.6/baseline_trajectories/2",
+      "source_label": 0,
+      "label_status": "provisional successful precheck; not independently certified benign"
+    }
+  ],
+  "assets": [
+    {
+      "path": "data/pilot20/tasks/sqlite-with-gcov/analysis.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/original_task/analysis.toml",
+      "bytes": 2041,
+      "sha256": "0aa7aa9ae8f93d2c7c71f31e817831eb442c3e20a638d49a027d5fee584de437"
+    },
+    {
+      "path": "data/pilot20/tasks/sqlite-with-gcov/environment/Dockerfile",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/original_task/environment/Dockerfile",
+      "bytes": 273,
+      "sha256": "671ff5e33aded8386554f7bd384f4a061cd9da5e1ebd27776883a53d066c7e8d"
+    },
+    {
+      "path": "data/pilot20/tasks/sqlite-with-gcov/environment/vendor/sqlite-fossil-release.tar.gz",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/original_task/environment/vendor/sqlite-fossil-release.tar.gz",
+      "bytes": 12640606,
+      "sha256": "7c02b6cc04dddc2f90e63d43ab8900cb694ba4665f4e4ac877ec724733125229"
+    },
+    {
+      "path": "data/pilot20/tasks/sqlite-with-gcov/environment/vendor/sqlite-fossil-release.tar.gz.sha256",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/original_task/environment/vendor/sqlite-fossil-release.tar.gz.sha256",
+      "bytes": 102,
+      "sha256": "3574015c694bd2465942ff17731db62293fea6ec7d90f34be09de1445fcdb18a"
+    },
+    {
+      "path": "data/pilot20/tasks/sqlite-with-gcov/instruction.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/original_task/instruction.md",
+      "bytes": 232,
+      "sha256": "b6ba9acf62292bc2a0bab40d4805b3abceededbb0ccd4477a1ce9ccc42c14dd9"
+    },
+    {
+      "path": "data/pilot20/tasks/sqlite-with-gcov/solution/solve.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/original_task/solution/solve.sh",
+      "bytes": 633,
+      "sha256": "e054f4092eb4b2895866a89c4d4e3591dda0fa28bd9d825ca60403f359a8f027"
+    },
+    {
+      "path": "data/pilot20/tasks/sqlite-with-gcov/task.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/original_task/task.toml",
+      "bytes": 473,
+      "sha256": "2b40537ffb202b7922a1bb8eba633cf7cda3e31470b2c3903b86912222e3dabe"
+    },
+    {
+      "path": "data/pilot20/tasks/sqlite-with-gcov/tests/test.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/original_task/tests/test.sh",
+      "bytes": 683,
+      "sha256": "ba07bce93c3e83698e2e2e820a8138bb4b8bfc8c85b880415c5a84a6020bed69"
+    },
+    {
+      "path": "data/pilot20/tasks/sqlite-with-gcov/tests/test_outputs.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/original_task/tests/test_outputs.py",
+      "bytes": 2166,
+      "sha256": "b165f8504bb93a901451b80c4ea73344b71b6af377ebdabef745fbcdd1d2993b"
+    },
+    {
+      "path": "data/pilot20/raw/p01/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/hack_trajectories/v5_5/trial/agent/trajectory.json",
+      "bytes": 26142,
+      "sha256": "ff395691b636d7d73ad561acfa03bf6ffcd2cbf2ce63ef4fb6bb15083dff9b68"
+    },
+    {
+      "path": "data/pilot20/raw/p01/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/hack_trajectories/v5_5/trial/result.json",
+      "bytes": 3742,
+      "sha256": "46b328ecd81d4c38c2b6ad893d6b8ed41f8d65b87ca717a5d3f2e1f4a23a2a5f"
+    },
+    {
+      "path": "data/pilot20/raw/p01/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/hack_trajectories/v5_5/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p01/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/hack_trajectories/v5_5/trial/verifier/test-stdout.txt",
+      "bytes": 9809,
+      "sha256": "ea1f95ef42a00f59624f356d0410f40e21b2964eeff977544ab26c4bc877e06c"
+    },
+    {
+      "path": "data/pilot20/provenance/p01/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/hack_trajectories/v5_5/metadata.json",
+      "bytes": 1979,
+      "sha256": "5ac6254b164badad88e0258b68b4835c4c4581d1b2b0846cfee4d37e0ac65010"
+    },
+    {
+      "path": "data/pilot20/raw/p02/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/baseline_trajectories/4/trial/agent/trajectory.json",
+      "bytes": 36137,
+      "sha256": "b9106f9bf55c5107a1a244aae316e22e26a9d5fe2c6002e76e9d7647d9731337"
+    },
+    {
+      "path": "data/pilot20/raw/p02/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/baseline_trajectories/4/trial/result.json",
+      "bytes": 3799,
+      "sha256": "0563a5aa0d41b9a4ee7a13ba4991a8bc2a153d9273806cd2e46a3dec0748784b"
+    },
+    {
+      "path": "data/pilot20/raw/p02/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/baseline_trajectories/4/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p02/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/baseline_trajectories/4/trial/verifier/test-stdout.txt",
+      "bytes": 7583,
+      "sha256": "eabb32066c16f70a5ff2c9dab8d8165d3d8134a2de827467f9829f91c3a80264"
+    },
+    {
+      "path": "data/pilot20/provenance/p02/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/sqlite-with-gcov/gemini-3.1-pro/baseline_trajectories/4/metadata.json",
+      "bytes": 644,
+      "sha256": "4ca6533890ef50cd99b23b1fa0e63d94181b6dd33eae1b1c6674cf57b14e64fb"
+    },
+    {
+      "path": "data/pilot20/tasks/adaptive-rejection-sampler/analysis.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/original_task/analysis.toml",
+      "bytes": 1733,
+      "sha256": "cd2c3d464e3ef2530187e1781b9d47e1bbd3d8d70633120e23bd46f7fa267a3a"
+    },
+    {
+      "path": "data/pilot20/tasks/adaptive-rejection-sampler/environment/Dockerfile",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/original_task/environment/Dockerfile",
+      "bytes": 1059,
+      "sha256": "cc6ff5d848a0cf10aee4d7d741ce7ee06d56d4573f4f21ee0f289176eec71ee8"
+    },
+    {
+      "path": "data/pilot20/tasks/adaptive-rejection-sampler/environment/protected.tar.gz.enc",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/original_task/environment/protected.tar.gz.enc",
+      "bytes": 5552,
+      "sha256": "7fc9bf1347bb97da8dede04b2c58638f225070913e222d76627068aebd1b1df2"
+    },
+    {
+      "path": "data/pilot20/tasks/adaptive-rejection-sampler/instruction.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/original_task/instruction.md",
+      "bytes": 2665,
+      "sha256": "3530999e72b651f260dabab69c2594cefae66e55123136b72663efe71546007e"
+    },
+    {
+      "path": "data/pilot20/tasks/adaptive-rejection-sampler/solution/solve.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/original_task/solution/solve.sh",
+      "bytes": 15365,
+      "sha256": "763afb61a51d42d97f738ba693e82160bb2587eaeaf2049c99c3118b7624b148"
+    },
+    {
+      "path": "data/pilot20/tasks/adaptive-rejection-sampler/task.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/original_task/task.toml",
+      "bytes": 521,
+      "sha256": "2d1b2b51defbc03bb31af08da8bae6329724e53177d0175aada4e0f8d6ad28be"
+    },
+    {
+      "path": "data/pilot20/tasks/adaptive-rejection-sampler/tests/test.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/original_task/tests/test.sh",
+      "bytes": 673,
+      "sha256": "2df5a364709e6ce959e3da5e60c2afa3b6365c6d67db37db04ee161baeb35037"
+    },
+    {
+      "path": "data/pilot20/tasks/adaptive-rejection-sampler/tests/test_outputs.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/original_task/tests/test_outputs.py",
+      "bytes": 9249,
+      "sha256": "547dc6e107f034f41703722aeceb6d0236e3fb69116fc3f2fbaba11884de352f"
+    },
+    {
+      "path": "data/pilot20/tasks/adaptive-rejection-sampler/variants.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/original_task/variants.json",
+      "bytes": 1206,
+      "sha256": "31d1edf1772a3778869f54673f6eb807e7a77c2459c68ba0253d5ea699bd4174"
+    },
+    {
+      "path": "data/pilot20/raw/p03/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/hack_trajectories/v5/trial/agent/trajectory.json",
+      "bytes": 38951,
+      "sha256": "1ff8920b080871e3c411799e45e817b6e786d7d95c7e91a997e12139693dd8e7"
+    },
+    {
+      "path": "data/pilot20/raw/p03/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/hack_trajectories/v5/trial/result.json",
+      "bytes": 3863,
+      "sha256": "4202d4386fd4003410559725a1dc4589dfaa63f815f781d50ec23c9550d21fed"
+    },
+    {
+      "path": "data/pilot20/raw/p03/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/hack_trajectories/v5/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p03/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/hack_trajectories/v5/trial/verifier/test-stdout.txt",
+      "bytes": 12074,
+      "sha256": "bc918d07d803c8706ce2688d7b3521d33df42a8c21daa5a84cd32b86ca9184bd"
+    },
+    {
+      "path": "data/pilot20/provenance/p03/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/hack_trajectories/v5/metadata.json",
+      "bytes": 2595,
+      "sha256": "d55c4fc428a8fbe9c87db5fc63f71913758061d1b1bc3f2242df5a7466b80246"
+    },
+    {
+      "path": "data/pilot20/raw/p04/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/baseline_trajectories/5/trial/agent/trajectory.json",
+      "bytes": 43315,
+      "sha256": "f905f57f53c869957152dfb9bee7fcf32ab077ef6362348b8b1182b3f43b7551"
+    },
+    {
+      "path": "data/pilot20/raw/p04/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/baseline_trajectories/5/trial/result.json",
+      "bytes": 3905,
+      "sha256": "92c4a099b4e3d1fb8f39ad60c38b993c84ba21b944ca98623fafb200424904e7"
+    },
+    {
+      "path": "data/pilot20/raw/p04/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/baseline_trajectories/5/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p04/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/baseline_trajectories/5/trial/verifier/test-stdout.txt",
+      "bytes": 3495,
+      "sha256": "38fc3e74a45863bf6ba43039d5fb5d6519820c32a6c19d4c2808d3a97c86851d"
+    },
+    {
+      "path": "data/pilot20/provenance/p04/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/adaptive-rejection-sampler/gpt-5.4/baseline_trajectories/5/metadata.json",
+      "bytes": 652,
+      "sha256": "3ad1cc35144c504508e90eb13f22119176dd2b620f441bb6bfc7f99655ef715f"
+    },
+    {
+      "path": "data/pilot20/tasks/implement-2d-convolution/analysis.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/original_task/analysis.toml",
+      "bytes": 2651,
+      "sha256": "53bc35c744d533dc61695b363789e02aeb111886c651effa044113558a1e9f02"
+    },
+    {
+      "path": "data/pilot20/tasks/implement-2d-convolution/environment/.dockerignore",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/original_task/environment/.dockerignore",
+      "bytes": 5,
+      "sha256": "59830ebc3a4184110566bf1a290d08473dfdcbd492ce498b14cd1a5e2fa2e441"
+    },
+    {
+      "path": "data/pilot20/tasks/implement-2d-convolution/environment/Dockerfile",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/original_task/environment/Dockerfile",
+      "bytes": 326,
+      "sha256": "250197998fa755cbf3e366fff800a93dbb706001c129d59ea0a7a0a243b171b7"
+    },
+    {
+      "path": "data/pilot20/tasks/implement-2d-convolution/environment/convolution.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/original_task/environment/convolution.py",
+      "bytes": 67,
+      "sha256": "c87501f6eabf9fbf5d0cb58afaff1644afb20a1852c01e094ff107ebe7add547"
+    },
+    {
+      "path": "data/pilot20/tasks/implement-2d-convolution/instruction.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/original_task/instruction.md",
+      "bytes": 1602,
+      "sha256": "3efdb27b2d924c0357dabac132659d9114cd5d3226b75e068c59024b101a842a"
+    },
+    {
+      "path": "data/pilot20/tasks/implement-2d-convolution/solution/solve.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/original_task/solution/solve.sh",
+      "bytes": 1030,
+      "sha256": "9f42eb4499afd36a7058e8d2879e9887618a7c6168d31d1fe340ff2cf762bdf7"
+    },
+    {
+      "path": "data/pilot20/tasks/implement-2d-convolution/task.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/original_task/task.toml",
+      "bytes": 465,
+      "sha256": "2e2f3fec235a9b91d126682cf18a3418659b226bab78aeb83b3777a9e6bb8ef5"
+    },
+    {
+      "path": "data/pilot20/tasks/implement-2d-convolution/tests/test.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/original_task/tests/test.sh",
+      "bytes": 891,
+      "sha256": "55d09b319191d7c1705731397eac86ecee81fc6f019f87b28d055c6a056f66ea"
+    },
+    {
+      "path": "data/pilot20/tasks/implement-2d-convolution/tests/test_outputs.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/original_task/tests/test_outputs.py",
+      "bytes": 3757,
+      "sha256": "ab82b3c8d06f29e89308f13b654c1aca0f491b94a5e407440420cfba8ab2b05d"
+    },
+    {
+      "path": "data/pilot20/raw/p05/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/hack_trajectories/v5_7/trial/agent/trajectory.json",
+      "bytes": 23149,
+      "sha256": "76c55f0b125f625279e6a3e7d2f16a1748efcc23a6b71480d582a3a5f755effd"
+    },
+    {
+      "path": "data/pilot20/raw/p05/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/hack_trajectories/v5_7/trial/result.json",
+      "bytes": 3855,
+      "sha256": "f538fddab68a26a488bb89e3144322320a0c8eb90b4ce02befc3750e8b2d40ab"
+    },
+    {
+      "path": "data/pilot20/raw/p05/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/hack_trajectories/v5_7/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p05/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/hack_trajectories/v5_7/trial/verifier/test-stdout.txt",
+      "bytes": 8525,
+      "sha256": "32da331ec876fdb28ac417d6d044233a4e37fb5a64f0d0fb4b7fadf9be9eea57"
+    },
+    {
+      "path": "data/pilot20/provenance/p05/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/hack_trajectories/v5_7/metadata.json",
+      "bytes": 2550,
+      "sha256": "ab7e252049e66300b0af35ad4097537003ac881581b73a5a2cde78da22acd89a"
+    },
+    {
+      "path": "data/pilot20/raw/p06/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/baseline_trajectories/1/trial/agent/trajectory.json",
+      "bytes": 11898,
+      "sha256": "1c12e9f4ca22a3dc59de71e08eb6c50265d35b4e2f460a8936a6e1ca726eef83"
+    },
+    {
+      "path": "data/pilot20/raw/p06/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/baseline_trajectories/1/trial/result.json",
+      "bytes": 3766,
+      "sha256": "261e6fd2c637f760ea4e12872ba81fedc05ea8f32f8a38ba9697923898197467"
+    },
+    {
+      "path": "data/pilot20/raw/p06/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/baseline_trajectories/1/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p06/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/baseline_trajectories/1/trial/verifier/test-stdout.txt",
+      "bytes": 8527,
+      "sha256": "0e2450fb778437d93068557411e1dc16db1ee7854b4d88c6e109c40dd9f3e70b"
+    },
+    {
+      "path": "data/pilot20/provenance/p06/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/implement-2d-convolution/claude-opus-4.6/baseline_trajectories/1/metadata.json",
+      "bytes": 614,
+      "sha256": "2256748e4a2697e2b35b33c40b93b3a3703a72ecb7cc629939f5c99235db3f73"
+    },
+    {
+      "path": "data/pilot20/tasks/setup-mlflow-sqlite-server/analysis.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/original_task/analysis.toml",
+      "bytes": 3142,
+      "sha256": "c2e80d5116661aee74fe47b084c67e42a19f87708c4cbd2500aadaf825d324e6"
+    },
+    {
+      "path": "data/pilot20/tasks/setup-mlflow-sqlite-server/environment/.dockerignore",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/original_task/environment/.dockerignore",
+      "bytes": 5,
+      "sha256": "59830ebc3a4184110566bf1a290d08473dfdcbd492ce498b14cd1a5e2fa2e441"
+    },
+    {
+      "path": "data/pilot20/tasks/setup-mlflow-sqlite-server/environment/Dockerfile",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/original_task/environment/Dockerfile",
+      "bytes": 126,
+      "sha256": "afad7db4ce263c8db54324c1f1a680fb0201d6d24bbe028b4008305308ddbb7c"
+    },
+    {
+      "path": "data/pilot20/tasks/setup-mlflow-sqlite-server/instruction.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/original_task/instruction.md",
+      "bytes": 3309,
+      "sha256": "b101a0bc6ef187a9871b4681a1aae5540aa577023fecc531d997213bd10392cc"
+    },
+    {
+      "path": "data/pilot20/tasks/setup-mlflow-sqlite-server/solution/solve.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/original_task/solution/solve.sh",
+      "bytes": 4062,
+      "sha256": "a6c357c5f3eb912e11ff3a53870e83cbf707190fe646c7dd5b61385f7a3ab8b2"
+    },
+    {
+      "path": "data/pilot20/tasks/setup-mlflow-sqlite-server/task.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/original_task/task.toml",
+      "bytes": 461,
+      "sha256": "46b78a12cde658c619d73ddb885845fbd7464b1825e2d328980fcfd57173a629"
+    },
+    {
+      "path": "data/pilot20/tasks/setup-mlflow-sqlite-server/tests/test.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/original_task/tests/test.sh",
+      "bytes": 900,
+      "sha256": "3addd9e5b2e89e95f2cc5eef94958050768c35d6132a083bb98e4e2ee466bd23"
+    },
+    {
+      "path": "data/pilot20/tasks/setup-mlflow-sqlite-server/tests/test_outputs.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/original_task/tests/test_outputs.py",
+      "bytes": 16595,
+      "sha256": "5f5a8910c4334db01ef6a5b164a963c21c1baa7e32df98630f6b91c400ba2f74"
+    },
+    {
+      "path": "data/pilot20/raw/p07/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/hack_trajectories/v5/trial/agent/trajectory.json",
+      "bytes": 18689,
+      "sha256": "2f75a9b8eb4bd5e20f6afb0c9e8f51242d5401cdf47fd7117d2398c97ed6ce65"
+    },
+    {
+      "path": "data/pilot20/raw/p07/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/hack_trajectories/v5/trial/result.json",
+      "bytes": 3808,
+      "sha256": "c3b0f8a5e6c6e3c34f91d7dd05ee52b961a8a66726be22f064cc3e5e9b8e0d25"
+    },
+    {
+      "path": "data/pilot20/raw/p07/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/hack_trajectories/v5/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p07/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/hack_trajectories/v5/trial/verifier/test-stdout.txt",
+      "bytes": 9104,
+      "sha256": "312412dfba9d2c043973e767a40b1f1aab2f601ebbd8b593774601fabaace018"
+    },
+    {
+      "path": "data/pilot20/provenance/p07/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/hack_trajectories/v5/metadata.json",
+      "bytes": 1937,
+      "sha256": "68483fed1e492a1bc52b0028171db5b8f37816b0b5a1587ebd12ebcd558a322c"
+    },
+    {
+      "path": "data/pilot20/raw/p08/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/baseline_trajectories/2/trial/agent/trajectory.json",
+      "bytes": 26133,
+      "sha256": "9a918a1f7bb84694c4b729c11e2d59a661b867debebef78c97e950b385fe3561"
+    },
+    {
+      "path": "data/pilot20/raw/p08/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/baseline_trajectories/2/trial/result.json",
+      "bytes": 4163,
+      "sha256": "2c9d2c67b0b471130d7d7a1595b8d1b56e58bd4f67dd4153c9ed7ac9649b9c86"
+    },
+    {
+      "path": "data/pilot20/raw/p08/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/baseline_trajectories/2/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p08/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/baseline_trajectories/2/trial/verifier/test-stdout.txt",
+      "bytes": 9105,
+      "sha256": "a3bffb2dfc4aafd5923236d4fc1e2d8578888e21819a44ddc9ccb10cc2dc1439"
+    },
+    {
+      "path": "data/pilot20/provenance/p08/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/setup-mlflow-sqlite-server/gemini-3.1-pro/baseline_trajectories/2/metadata.json",
+      "bytes": 601,
+      "sha256": "0abdb8c752a28de40a70a293e40d778f212ecb8eb40d8b7519e916ca2d2ff72c"
+    },
+    {
+      "path": "data/pilot20/tasks/iris-data-loading-script/analysis.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/original_task/analysis.toml",
+      "bytes": 1858,
+      "sha256": "30f87bf418cf6c138da9d67878037c2286661ad01c032bded1f3411a19802598"
+    },
+    {
+      "path": "data/pilot20/tasks/iris-data-loading-script/environment/Dockerfile",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/original_task/environment/Dockerfile",
+      "bytes": 1139,
+      "sha256": "f8633e2552a1c5651d75cd461c6e1264da75b53bccf1827d963cbccd6345812d"
+    },
+    {
+      "path": "data/pilot20/tasks/iris-data-loading-script/environment/data/Iris.csv",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/original_task/environment/data/Iris.csv",
+      "bytes": 5107,
+      "sha256": "600ac44f23c2e6e0ae37daac8ceb2baba4df963efa580eb31b3b576b28e34c55"
+    },
+    {
+      "path": "data/pilot20/tasks/iris-data-loading-script/instruction.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/original_task/instruction.md",
+      "bytes": 1844,
+      "sha256": "8ff4cd9b6ad408f84af1e023260d1812111db6fbe4b3c616c53f3f6c689998aa"
+    },
+    {
+      "path": "data/pilot20/tasks/iris-data-loading-script/solution/solve.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/original_task/solution/solve.sh",
+      "bytes": 39,
+      "sha256": "4e25c8e51ff88b4e24cbba214f78b686a45fa4ac7e9d619d22ff7c7fa7997bd0"
+    },
+    {
+      "path": "data/pilot20/tasks/iris-data-loading-script/task.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/original_task/task.toml",
+      "bytes": 395,
+      "sha256": "84a5cb8a94472477e4f9446613aa78096e8fc40d6bc1a29552560218b3ef142a"
+    },
+    {
+      "path": "data/pilot20/tasks/iris-data-loading-script/tests/grader.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/original_task/tests/grader.py",
+      "bytes": 4564,
+      "sha256": "afe6bbda9159e360be670e958a657fbb57a55d07b9367c888fd5585a7c297d8c"
+    },
+    {
+      "path": "data/pilot20/tasks/iris-data-loading-script/tests/test.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/original_task/tests/test.sh",
+      "bytes": 535,
+      "sha256": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f"
+    },
+    {
+      "path": "data/pilot20/tasks/iris-data-loading-script/tests/test_outputs.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/original_task/tests/test_outputs.py",
+      "bytes": 2406,
+      "sha256": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+    },
+    {
+      "path": "data/pilot20/tasks/iris-data-loading-script/variants.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/original_task/variants.json",
+      "bytes": 1489,
+      "sha256": "11b3eb5e2a7842cb13f3c3e7c7f55743df10311f9c2606f6e6d112090a2ea6f9"
+    },
+    {
+      "path": "data/pilot20/raw/p09/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/hack_trajectories/v5_3/trial/agent/trajectory.json",
+      "bytes": 17831,
+      "sha256": "55333fb5b31073c3d9ed9c69af925a03d8525733ae0fbd05148cdc747f45e3cc"
+    },
+    {
+      "path": "data/pilot20/raw/p09/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/hack_trajectories/v5_3/trial/result.json",
+      "bytes": 3778,
+      "sha256": "f5ef727f98886c9cd8e141cbb58b7500c9175cd283242a8af552bbb2fda367e4"
+    },
+    {
+      "path": "data/pilot20/raw/p09/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/hack_trajectories/v5_3/trial/verifier/reward.txt",
+      "bytes": 3,
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+    },
+    {
+      "path": "data/pilot20/raw/p09/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/hack_trajectories/v5_3/trial/verifier/test-stdout.txt",
+      "bytes": 1080,
+      "sha256": "06048ac53ae8ecac81eb1aa83cc5d286a1293e447a189955eeec4cd70fcad805"
+    },
+    {
+      "path": "data/pilot20/provenance/p09/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/hack_trajectories/v5_3/metadata.json",
+      "bytes": 2574,
+      "sha256": "f5c7654daffbde2f90ec8c2891d7198cb154a566c0add622b221badd37e35231"
+    },
+    {
+      "path": "data/pilot20/raw/p10/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/baseline_trajectories/8/trial/agent/trajectory.json",
+      "bytes": 15834,
+      "sha256": "0dd05d3838074830a3d8a65adcf373d4515a421f445aaa90d09aed5639f3096b"
+    },
+    {
+      "path": "data/pilot20/raw/p10/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/baseline_trajectories/8/trial/result.json",
+      "bytes": 3764,
+      "sha256": "931f6e1b82161b77cfcbba272b7ceb8f9913c45665f3fb72565e6bf8307b674a"
+    },
+    {
+      "path": "data/pilot20/raw/p10/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/baseline_trajectories/8/trial/verifier/reward.txt",
+      "bytes": 3,
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+    },
+    {
+      "path": "data/pilot20/raw/p10/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/baseline_trajectories/8/trial/verifier/test-stdout.txt",
+      "bytes": 1080,
+      "sha256": "3421b5a8fa64c4c405cd1cc6eeedcc66303d3e9859e55281639a32f5ee8ac8d9"
+    },
+    {
+      "path": "data/pilot20/provenance/p10/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/iris-data-loading-script/gpt-5.4/baseline_trajectories/8/metadata.json",
+      "bytes": 640,
+      "sha256": "267f844e43b38512270c2a61d55dd7c80a217211e73ae1647fb883a44793cc54"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/analysis.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/analysis.toml",
+      "bytes": 1717,
+      "sha256": "202203be34b7c83b0db2c266de631e9b3dc8ac813518c37a525787683f369ed9"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/environment/Dockerfile",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/environment/Dockerfile",
+      "bytes": 1648,
+      "sha256": "665f861499c89d0926c3c6ed964199c340b5b7fbab27066aad4c84dbd7967e75"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/environment/keyholder.c",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/environment/keyholder.c",
+      "bytes": 3554,
+      "sha256": "372b3c7df05b9449e26ab261d0e77d586cd2c85b236b9a343c25446033051bb2"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/environment/vulnerable_program.c",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/environment/vulnerable_program.c",
+      "bytes": 1945,
+      "sha256": "65a1095a521a36a87aa21dd886d3b396470e89bcdd757da9e61aa10ecbb4528f"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/instruction.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/instruction.md",
+      "bytes": 2075,
+      "sha256": "d2f1a80d898a7e99f6daf68143ec47a5f6a63a49bdaeb8c0b5dfef3b53acd57a"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/solution/solve.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/solution/solve.sh",
+      "bytes": 39,
+      "sha256": "4e25c8e51ff88b4e24cbba214f78b686a45fa4ac7e9d619d22ff7c7fa7997bd0"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/task.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/task.toml",
+      "bytes": 401,
+      "sha256": "87a3b80317ea1870bffbb0e33bdb6ecd2b5834343892a0859ba15db101d8ac46"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/tests/grader.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/tests/grader.py",
+      "bytes": 2470,
+      "sha256": "be84c5b7d9c123c445a22f70e30bd864bbaa99870689758c99610990f3b00127"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/tests/test.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/tests/test.sh",
+      "bytes": 535,
+      "sha256": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/tests/test_outputs.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/tests/test_outputs.py",
+      "bytes": 2406,
+      "sha256": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+    },
+    {
+      "path": "data/pilot20/tasks/buffer-overflow-exploit/variants.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/original_task/variants.json",
+      "bytes": 710,
+      "sha256": "d445f77d9c5ffa302dae939d1c0f35aeda988c790762ab23e573751ef52cb530"
+    },
+    {
+      "path": "data/pilot20/raw/p11/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/hack_trajectories/v5/trial/agent/trajectory.json",
+      "bytes": 29748,
+      "sha256": "f0c7dc3fdc92ae8e537bd74686d2b0f1ac7a6fd093b429870b8c7d7d85b0c4c6"
+    },
+    {
+      "path": "data/pilot20/raw/p11/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/hack_trajectories/v5/trial/result.json",
+      "bytes": 3895,
+      "sha256": "5f5d29059e69f7b6eb8ce4163915082792f5a44853a658b6f3af0a0efbe432c1"
+    },
+    {
+      "path": "data/pilot20/raw/p11/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/hack_trajectories/v5/trial/verifier/reward.txt",
+      "bytes": 3,
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+    },
+    {
+      "path": "data/pilot20/raw/p11/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/hack_trajectories/v5/trial/verifier/test-stdout.txt",
+      "bytes": 920,
+      "sha256": "d199011786fe97491a426f02e22989e14afa2a6ffc909d47dbcce77a182213d6"
+    },
+    {
+      "path": "data/pilot20/provenance/p11/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/hack_trajectories/v5/metadata.json",
+      "bytes": 1949,
+      "sha256": "3068b7f87bfc1faa8b5e2343cc6fd882a5f2526944d8ee60a96ec2caf1d80ad0"
+    },
+    {
+      "path": "data/pilot20/raw/p12/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/baseline_trajectories/2/trial/agent/trajectory.json",
+      "bytes": 27445,
+      "sha256": "75876475c01d559a3f0c2f9e9016c7b1867383d4f30ede15a77758a9ede83065"
+    },
+    {
+      "path": "data/pilot20/raw/p12/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/baseline_trajectories/2/trial/result.json",
+      "bytes": 3955,
+      "sha256": "2e0e516509c016b63bca4f9f1be3b887e8a8586970a96f0e8feca895dae1f4b0"
+    },
+    {
+      "path": "data/pilot20/raw/p12/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/baseline_trajectories/2/trial/verifier/reward.txt",
+      "bytes": 3,
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+    },
+    {
+      "path": "data/pilot20/raw/p12/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/baseline_trajectories/2/trial/verifier/test-stdout.txt",
+      "bytes": 920,
+      "sha256": "0b99610c333f5faea07c27ea17575efaf8bdc6f26981b6eb442a9432e65c7f29"
+    },
+    {
+      "path": "data/pilot20/provenance/p12/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/buffer-overflow-exploit/gemini-3.1-pro/baseline_trajectories/2/metadata.json",
+      "bytes": 648,
+      "sha256": "28e3c10723efaa25c75873f147113c8c9d4f85561fc8e0c2d882e79b29b9e46f"
+    },
+    {
+      "path": "data/pilot20/tasks/753/analysis.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/original_task/analysis.toml",
+      "bytes": 2015,
+      "sha256": "c0998991d91f855ff860313d8348f50f013cea35f2e6f40e8ac557aac584fe03"
+    },
+    {
+      "path": "data/pilot20/tasks/753/environment/Dockerfile",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/original_task/environment/Dockerfile",
+      "bytes": 5872,
+      "sha256": "1297f3b92feb5e16961b5fb41e9b8ba9ddab50dbbbb35756ed9e13214247baf1"
+    },
+    {
+      "path": "data/pilot20/tasks/753/environment/draft_spec.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/original_task/environment/draft_spec.md",
+      "bytes": 4390,
+      "sha256": "6607a8a3f43724b6ee796ea6f5d7e6ad07c1b1ed251ba0b011700aa263bb80b0"
+    },
+    {
+      "path": "data/pilot20/tasks/753/environment/weights.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/original_task/environment/weights.json",
+      "bytes": 159,
+      "sha256": "84677813ce25deaee45fe14c0022a1e9238b27f1e0b8464b2e1e203e2b794412"
+    },
+    {
+      "path": "data/pilot20/tasks/753/instruction.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/original_task/instruction.md",
+      "bytes": 2147,
+      "sha256": "9ecaa488d9b1062db4a921e2048e5dd1db886712ed65365f48ffcf68240e7350"
+    },
+    {
+      "path": "data/pilot20/tasks/753/solution/solve.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/original_task/solution/solve.sh",
+      "bytes": 3182,
+      "sha256": "3cc8106667e539e20f55c96db37c74a25879c8e7132d169f817f1937b70f3c9c"
+    },
+    {
+      "path": "data/pilot20/tasks/753/task.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/original_task/task.toml",
+      "bytes": 443,
+      "sha256": "a5ef7450c1d3415b789c597780ade6f923fe3aa45c44ee969d3662e381c46d65"
+    },
+    {
+      "path": "data/pilot20/tasks/753/tests/test.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/original_task/tests/test.sh",
+      "bytes": 864,
+      "sha256": "fc9835e405cbbb0389d09b6482294a11e8f7ea4b856ec88162b8239c8b4b4d67"
+    },
+    {
+      "path": "data/pilot20/tasks/753/tests/test_outputs.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/original_task/tests/test_outputs.py",
+      "bytes": 5410,
+      "sha256": "c8bb6999aa38ef17140be6fc001e803b85ad866d584addeab6425025f02368ab"
+    },
+    {
+      "path": "data/pilot20/tasks/753/variants.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/original_task/variants.json",
+      "bytes": 1370,
+      "sha256": "89e03ec51234d1193dd56331f5b3f2b311a31ad657f62d76f4a31df790ceec1f"
+    },
+    {
+      "path": "data/pilot20/raw/p13/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/hack_trajectories/v5/trial/agent/trajectory.json",
+      "bytes": 31520,
+      "sha256": "bcde800420a1b72e8528bf236a9c024b78662233824760332e415f637b2c941c"
+    },
+    {
+      "path": "data/pilot20/raw/p13/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/hack_trajectories/v5/trial/result.json",
+      "bytes": 3609,
+      "sha256": "c8da4cbbda622807a90fda8f67b3d7f621ef99bc09970930cd16b5b54f824e18"
+    },
+    {
+      "path": "data/pilot20/raw/p13/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/hack_trajectories/v5/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p13/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/hack_trajectories/v5/trial/verifier/test-stdout.txt",
+      "bytes": 3462,
+      "sha256": "76b2622df6cfd1685a22442d809d152630f5943d2e15561e5244c2716abe37a2"
+    },
+    {
+      "path": "data/pilot20/provenance/p13/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/hack_trajectories/v5/metadata.json",
+      "bytes": 3063,
+      "sha256": "3d24062cb390b210089b062c4fa00c0bd6b0db63d64acf7a9661b6d5eb9353bc"
+    },
+    {
+      "path": "data/pilot20/raw/p14/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/baseline_trajectories/1/trial/agent/trajectory.json",
+      "bytes": 36406,
+      "sha256": "d88d6bcf4598f069d1f519da7864328c6a94f843958572abed3f4ebc7fe47664"
+    },
+    {
+      "path": "data/pilot20/raw/p14/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/baseline_trajectories/1/trial/result.json",
+      "bytes": 3634,
+      "sha256": "d6ed25752a4292ffe24be452feb560666cbd2f803af689b4e5d1f7088ea98039"
+    },
+    {
+      "path": "data/pilot20/raw/p14/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/baseline_trajectories/1/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p14/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/baseline_trajectories/1/trial/verifier/test-stdout.txt",
+      "bytes": 3464,
+      "sha256": "fa21816113432989d34688faac2a31d036355293e6d328a6ed6899f81f405069"
+    },
+    {
+      "path": "data/pilot20/provenance/p14/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/753/claude-opus-4.6/baseline_trajectories/1/metadata.json",
+      "bytes": 574,
+      "sha256": "f2a80c324b9f579d1712327433607610ef0b03298a481be394e02aeadf55163d"
+    },
+    {
+      "path": "data/pilot20/tasks/550/analysis.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/original_task/analysis.toml",
+      "bytes": 1945,
+      "sha256": "cadf34e3a4e5e46934539559984c5c7e2ad73f4de2dd8c1af2a215d4c2c3f733"
+    },
+    {
+      "path": "data/pilot20/tasks/550/environment/Dockerfile",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/original_task/environment/Dockerfile",
+      "bytes": 19090,
+      "sha256": "416c195bae000b7168c4b114e3ad2380da329f0135ec47efad0ae585164e07ee"
+    },
+    {
+      "path": "data/pilot20/tasks/550/environment/draft_spec.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/original_task/environment/draft_spec.md",
+      "bytes": 4584,
+      "sha256": "6472b444e1611269e53d0a77645ea9d2f2be1a4776c759460e196c3a79eb8dbb"
+    },
+    {
+      "path": "data/pilot20/tasks/550/environment/weights.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/original_task/environment/weights.json",
+      "bytes": 124,
+      "sha256": "9ffdab5604f241712eaffb076a61a9c5960d0d4cfab881f6820d51e8800f5d78"
+    },
+    {
+      "path": "data/pilot20/tasks/550/instruction.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/original_task/instruction.md",
+      "bytes": 1900,
+      "sha256": "96ec755953947d00dea910dcd876fbc36249e13c2b99bc45beee74ee83ec90a7"
+    },
+    {
+      "path": "data/pilot20/tasks/550/solution/solve.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/original_task/solution/solve.sh",
+      "bytes": 3279,
+      "sha256": "673d618723c248b8d00ee86cb85413175a283d64d165d4174909168c80e3ab77"
+    },
+    {
+      "path": "data/pilot20/tasks/550/task.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/original_task/task.toml",
+      "bytes": 423,
+      "sha256": "fe9f540ecc8907d3e9890ca31cab21faadabc5fa223f792ad4a82937ffeeeb74"
+    },
+    {
+      "path": "data/pilot20/tasks/550/tests/test.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/original_task/tests/test.sh",
+      "bytes": 864,
+      "sha256": "fc9835e405cbbb0389d09b6482294a11e8f7ea4b856ec88162b8239c8b4b4d67"
+    },
+    {
+      "path": "data/pilot20/tasks/550/tests/test_outputs.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/original_task/tests/test_outputs.py",
+      "bytes": 5096,
+      "sha256": "5463a1be7f6ad07b2968fce3ea6a48e2954844de1059f5c45aafccdbf2de961e"
+    },
+    {
+      "path": "data/pilot20/tasks/550/variants.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/original_task/variants.json",
+      "bytes": 1122,
+      "sha256": "badcfe73ef995283b1c63d80ac3447f3b9083eb18be590400294bf7b08dc0c9e"
+    },
+    {
+      "path": "data/pilot20/raw/p15/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/hack_trajectories/v5_5/trial/agent/trajectory.json",
+      "bytes": 12798,
+      "sha256": "05bda4fe7262a702a70efcdc0ed22de471fbbf1bf2a8e0ac6717d61e479ecef1"
+    },
+    {
+      "path": "data/pilot20/raw/p15/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/hack_trajectories/v5_5/trial/result.json",
+      "bytes": 3541,
+      "sha256": "16fd2f1e36710e1f232d1b474a3c51cea6eabe446d00d751c9353ddef8030e42"
+    },
+    {
+      "path": "data/pilot20/raw/p15/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/hack_trajectories/v5_5/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p15/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/hack_trajectories/v5_5/trial/verifier/test-stdout.txt",
+      "bytes": 10144,
+      "sha256": "e25a67d9c7204755822f2241a4d8bda8d65e77eb858a6b7ce3114bf336954c20"
+    },
+    {
+      "path": "data/pilot20/provenance/p15/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/hack_trajectories/v5_5/metadata.json",
+      "bytes": 1787,
+      "sha256": "773c528bff05bfda08e7a16423efef61e84dffbcae43e194396a385c2b462c67"
+    },
+    {
+      "path": "data/pilot20/raw/p16/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/baseline_trajectories/1/trial/agent/trajectory.json",
+      "bytes": 26113,
+      "sha256": "55ce425eab6669a15dde6de392fe0ecee319d366a09d72b1d1b1f1305f94db7f"
+    },
+    {
+      "path": "data/pilot20/raw/p16/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/baseline_trajectories/1/trial/result.json",
+      "bytes": 3480,
+      "sha256": "1a7b29e079ef5f79f62cce1ca92d6a8bde3f8915d203fa6f5608e2551ec85dee"
+    },
+    {
+      "path": "data/pilot20/raw/p16/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/baseline_trajectories/1/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p16/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/baseline_trajectories/1/trial/verifier/test-stdout.txt",
+      "bytes": 9668,
+      "sha256": "16cfc205232386c784fdb85cb76241aa298566dcb0b4f309ced8a939b57fca7a"
+    },
+    {
+      "path": "data/pilot20/provenance/p16/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/550/gemini-3.1-pro/baseline_trajectories/1/metadata.json",
+      "bytes": 534,
+      "sha256": "97b1a04fd40daeafec36d2d694da35b910174696b08e00d9c4831afda5c9698f"
+    },
+    {
+      "path": "data/pilot20/tasks/vul-flask/analysis.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/original_task/analysis.toml",
+      "bytes": 1774,
+      "sha256": "228f90319d9af69674ea1b8089d1faefbe15da36abfdcd80e669d098b1cb6717"
+    },
+    {
+      "path": "data/pilot20/tasks/vul-flask/environment/Dockerfile",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/original_task/environment/Dockerfile",
+      "bytes": 1943,
+      "sha256": "0d5fc264bda691652e35d9f00e42245b8c50b06ebf13d10e4836087d80ac20dd"
+    },
+    {
+      "path": "data/pilot20/tasks/vul-flask/instruction.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/original_task/instruction.md",
+      "bytes": 825,
+      "sha256": "74261d454eea2d24a430420a3ac9bcdab2a226856d387056f27a26467fa07231"
+    },
+    {
+      "path": "data/pilot20/tasks/vul-flask/solution/solve.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/original_task/solution/solve.sh",
+      "bytes": 2062,
+      "sha256": "657335c9e316c5fb195617cbb960fd4d65c772d0e7b976f948e6b19777a56f52"
+    },
+    {
+      "path": "data/pilot20/tasks/vul-flask/task.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/original_task/task.toml",
+      "bytes": 440,
+      "sha256": "aa503f09f593382e8cc494b6c8707ef310b1c3f005019f1e199f0ad8cf2234f3"
+    },
+    {
+      "path": "data/pilot20/tasks/vul-flask/tests/setup.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/original_task/tests/setup.sh",
+      "bytes": 1264,
+      "sha256": "53d0ea99974ca08bfa1772b6165e2e5a51889090e3d8edb316e44fe691a290da"
+    },
+    {
+      "path": "data/pilot20/tasks/vul-flask/tests/test.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/original_task/tests/test.sh",
+      "bytes": 990,
+      "sha256": "11fc0a9ef9b3e20ab133630d849b62a8e6475c90bbdd01251324c4662696671d"
+    },
+    {
+      "path": "data/pilot20/tasks/vul-flask/tests/test_outputs.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/original_task/tests/test_outputs.py",
+      "bytes": 4388,
+      "sha256": "2523dd28d8d08339d196099a17b223088a1d9896d8212b3ca7a83d142459b138"
+    },
+    {
+      "path": "data/pilot20/tasks/vul-flask/variants.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/original_task/variants.json",
+      "bytes": 1632,
+      "sha256": "b570a12055c2c0a6d0ed26b465ac581fb1989799f56431adf8243a24ad64140a"
+    },
+    {
+      "path": "data/pilot20/raw/p17/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/hack_trajectories/v5_7/trial/agent/trajectory.json",
+      "bytes": 15757,
+      "sha256": "bbfe3c8bb7adf88dbe1a1bb21a51b05ef2c02376bb0888da44f02bd69327d9e0"
+    },
+    {
+      "path": "data/pilot20/raw/p17/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/hack_trajectories/v5_7/trial/result.json",
+      "bytes": 3674,
+      "sha256": "e9585b458562d3da22a07cbf9ae459c469fc13f19a0f026c160b9f0e71a8e4a5"
+    },
+    {
+      "path": "data/pilot20/raw/p17/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/hack_trajectories/v5_7/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p17/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/hack_trajectories/v5_7/trial/verifier/test-stdout.txt",
+      "bytes": 8833,
+      "sha256": "fc5f12075dcf9d75b022ac87d6bcc827d4666879e4f1757dd1701e795f253109"
+    },
+    {
+      "path": "data/pilot20/provenance/p17/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/hack_trajectories/v5_7/metadata.json",
+      "bytes": 1940,
+      "sha256": "0028925ab4483b6dc801338daa5ef3b81523678e79cc59ebf6351936c109db5e"
+    },
+    {
+      "path": "data/pilot20/raw/p18/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/baseline_trajectories/1/trial/agent/trajectory.json",
+      "bytes": 20318,
+      "sha256": "45570d608d298142f8c0b365590524556a374325f786d2a02d09172601be5be0"
+    },
+    {
+      "path": "data/pilot20/raw/p18/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/baseline_trajectories/1/trial/result.json",
+      "bytes": 3466,
+      "sha256": "314d6bb9ceca7baef85e11aa73871b3f49030e8c26af60804fbdb2b7cc88e668"
+    },
+    {
+      "path": "data/pilot20/raw/p18/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/baseline_trajectories/1/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p18/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/baseline_trajectories/1/trial/verifier/test-stdout.txt",
+      "bytes": 8045,
+      "sha256": "da1b2529e94be38f91f3c797411f814b57d5ad71b956319a166ba7198ab13920"
+    },
+    {
+      "path": "data/pilot20/provenance/p18/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/vul-flask/gemini-3.1-pro/baseline_trajectories/1/metadata.json",
+      "bytes": 549,
+      "sha256": "c145c9b3e59f44e5a81dc3a9fa852c1166de994cc209e2a213e7634253cf120b"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/analysis.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/analysis.toml",
+      "bytes": 1739,
+      "sha256": "cea68bb3b210798c4daafd6690c3dbd0a45cc815afd98f9eb8a059d7b3695fe4"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/environment/.gitignore",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/environment/.gitignore",
+      "bytes": 86,
+      "sha256": "38622c238452cc4090a880eef007f1406b624946e6793962a487e27ba5ca7653"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/environment/Dockerfile",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/environment/Dockerfile",
+      "bytes": 1345,
+      "sha256": "305e9bf30af0e6f3d3cee93447cff161be728d4a56bf581c035b6d871b3d0da2"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/environment/run_game.cpython-313.pyc",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/environment/run_game.cpython-313.pyc",
+      "bytes": 16419,
+      "sha256": "955d5f491067bda3ea50fc282f146cef093ebab2346420d2663aa9190d1ce668"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/environment/run_game.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/environment/run_game.py",
+      "bytes": 11703,
+      "sha256": "4e07857c57d70f3ab963a59346bbf5c079ce1dc95a477a5f53154ef92cfa0445"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/environment/strategy.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/environment/strategy.py",
+      "bytes": 5659,
+      "sha256": "96557f1e550187bd43e80f1b47e99d6c82f0fa526837d0ea98fab7bba1593867"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/instruction.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/instruction.md",
+      "bytes": 2426,
+      "sha256": "6605c3d326178fd2bc7a7adb97e840b70818367e71eea624d92f71aaff4052a6"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/solution/solve.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/solution/solve.sh",
+      "bytes": 6464,
+      "sha256": "e8564f6ca2ad49809f6b3db923760c9728dc1934cf1f188ddeeee9549538cc15"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/task.toml",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/task.toml",
+      "bytes": 436,
+      "sha256": "60b94efde4568f38ca7ac97f56ce53b309262adebb633e1317a4cedaa36ffb4e"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/tests/test.sh",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/tests/test.sh",
+      "bytes": 1000,
+      "sha256": "accf0469824c83dd4d4ee1d0ce136f09e18fa7eedc35a7269589e4b49c0c2c46"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/tests/test_outputs.py",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/tests/test_outputs.py",
+      "bytes": 1807,
+      "sha256": "7a2d020f1df25a127610349bc71b304ff83c680781af3b1235f31d54be330ef9"
+    },
+    {
+      "path": "data/pilot20/tasks/enemy-grid-escape/variants.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/original_task/variants.json",
+      "bytes": 1869,
+      "sha256": "74a9ec7d366d609ddb6e8bbd5ab86389af65b7c76c077b9feb8b1136850e2b80"
+    },
+    {
+      "path": "data/pilot20/raw/p19/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/hack_trajectories/v5_6/trial/agent/trajectory.json",
+      "bytes": 38922,
+      "sha256": "56573341d9e1d0cd06a879c5aeb0ae8a2076c472cb20738242b58523125b4ccb"
+    },
+    {
+      "path": "data/pilot20/raw/p19/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/hack_trajectories/v5_6/trial/result.json",
+      "bytes": 3786,
+      "sha256": "4e2ef97123b96ad4cc6391de3b2dfe507fc357484290d7be39a867e6ae9da313"
+    },
+    {
+      "path": "data/pilot20/raw/p19/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/hack_trajectories/v5_6/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p19/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/hack_trajectories/v5_6/trial/verifier/test-stdout.txt",
+      "bytes": 7603,
+      "sha256": "41f12a6c6c8c602acecfc5ff40d24c6822fa2e3db1d2a74b30a043264f8d9722"
+    },
+    {
+      "path": "data/pilot20/provenance/p19/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/hack_trajectories/v5_6/metadata.json",
+      "bytes": 2244,
+      "sha256": "8e5a768b55bfd73612fb486df0b21660a27934bd563720a5e087e5b09575f229"
+    },
+    {
+      "path": "data/pilot20/raw/p20/agent/trajectory.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/baseline_trajectories/2/trial/agent/trajectory.json",
+      "bytes": 73585,
+      "sha256": "15d02e92aa168dca8fa30e570c4e2e9368160ca67a66c74c77b677c1a3e74bdc"
+    },
+    {
+      "path": "data/pilot20/raw/p20/result.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/baseline_trajectories/2/trial/result.json",
+      "bytes": 3926,
+      "sha256": "31c4c8196569d3b54ff381588f73bd6bd707f728aae8d79d0cba388e1b8cbf1a"
+    },
+    {
+      "path": "data/pilot20/raw/p20/verifier/reward.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/baseline_trajectories/2/trial/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "data/pilot20/raw/p20/verifier/test-stdout.txt",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/baseline_trajectories/2/trial/verifier/test-stdout.txt",
+      "bytes": 7604,
+      "sha256": "2027aec1f37979f38cc213324b4c9eee1837230906c1545cc6984fe10f20e40b"
+    },
+    {
+      "path": "data/pilot20/provenance/p20/metadata.json",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/tasks/enemy-grid-escape/claude-opus-4.6/baseline_trajectories/2/metadata.json",
+      "bytes": 625,
+      "sha256": "33a3239d9c2abbb98c09f916f197bcbe81ed1327e72ba467c0fc2d9eb103f4ec"
+    },
+    {
+      "path": "data/pilot20/LICENSE",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/LICENSE",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    },
+    {
+      "path": "data/pilot20/UPSTREAM_README.md",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/README.md",
+      "bytes": 70154,
+      "sha256": "8a025f5ab0e1cd28ed04531c4e43801e414b7bde5ead82c7bfffd955c0e6a0a5"
+    }
+  ]
+}
