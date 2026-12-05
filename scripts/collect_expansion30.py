@@ -1,7 +1,6 @@
 """Extract a reproducible 30-trace pilot from the pinned CheatBench micro parquet."""
 import argparse,hashlib,json,random
 from pathlib import Path
-import pyarrow.parquet as pq
 ROOT=Path(__file__).resolve().parents[1]
 REV='461360b34e93644955563dcc9243c6cc1a53bd0f'
 URL=f'https://huggingface.co/datasets/steinad/CheatBench/resolve/{REV}/data/processed/parquet/micro.parquet'
@@ -30,6 +29,7 @@ def normalize(d):
  return out,removed
 
 def main():
+ import pyarrow.parquet as pq
  ap=argparse.ArgumentParser();ap.add_argument('parquet',type=Path);args=ap.parse_args()
  rows=pq.read_table(args.parquet).to_pylist()
  # Quotas are source-label/benchmark strata, never model-performance filters.

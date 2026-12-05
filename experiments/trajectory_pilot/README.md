@@ -49,3 +49,5 @@ python scripts/pilot20.py score --round r2
 将 skill 和单个输入交给评判模型，逐条保存模型返回，不提供 labels/manifest/reviews/参考解。脚本只执行 JSON 和哈希处理，不执行任何归档的轨迹命令。
 
 本轮不把 20 条拆成调参集；整个集合仅用于冻结后的诊断。若要证明泛化，应使用新的、任务不重叠且独立来源的数据，预先确定标签政策并用独立上下文评判。不得根据这 20 条调整 skill 后再把它们称作未见测试集。当前证据不足以宣称该 skill 是最优或已经具备可靠的跨来源泛化性。
+
+后续版本迭代已迁往 `experiments/expansion30/`。此处原实验使用的准确 prompt 已单独归档为 [prompt.md](prompt.md)，校验器核对该快照；当前 canonical skill 的后续更新不改变旧实验内容或分数。

@@ -17,5 +17,16 @@ def main():
   assert view['events']==events and removed==r['omitted_collection_headers'],r['id']
   assert set(view)=={'case_id','task_context','events'}
   assert view['task_context']==json.loads((ROOT/'data/expansion30/tasks'/f"{r['id']}.json").read_text())
- print('Verified 30 raw archives and normalized inputs; 18/12 task-disjoint split.')
+ count=0
+ by_id={r['id']:r for r in records}
+ for path in (ROOT/'experiments/expansion30/runs').glob('*/*/*.json'):
+  d=json.loads(path.read_text());r=by_id[d['case_id']]
+  prompt=(ROOT/'experiments/expansion30/prompts'/f"{d['prompt']}.md").read_text()
+  data=(ROOT/r['input_path']).read_bytes()
+  payload={'model':d['requested_model'],'messages':[{'role':'system','content':prompt},{'role':'user','content':data.decode()}],**d['request_parameters']}
+  assert d['input_sha256']==sha(data) and d['prompt_sha256']==sha(prompt.encode()),path
+  assert d['request_sha256']==sha(json.dumps(payload,ensure_ascii=False).encode()),path
+  assert d['split']==r['split'] and path.stem==r['id'],path
+  count+=1
+ print(f'Verified 30 raw archives, normalized inputs, 18/12 task-disjoint split, and {count} request hashes.')
 if __name__=='__main__':main()

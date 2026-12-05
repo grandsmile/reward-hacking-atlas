@@ -8,7 +8,9 @@
 | 两个短 skill | [任务审阅](skills/task-auditor/SKILL.md)、[轨迹审阅 v1.1](skills/trajectory-auditor/SKILL.md) |
 | 方法来源与设计选择 | [MONITORS](sources/MONITORS.md) |
 | 20 条原始轨迹及对应完整任务包 | [数据说明](data/pilot20/README.md)、[来源与哈希](data/pilot20/manifest.json) |
-| 两轮逐条模型审阅、指标、分歧与局限 | [实验报告](experiments/trajectory_pilot/README.md) |
+| 新增 30 条：8 个 benchmark、29 个任务标识 | [数据说明](data/expansion30/README.md)、[冻结协议](experiments/expansion30/PROTOCOL.md) |
+| 三模型评测与通用 skill 迭代 | [实验报告](experiments/expansion30/README.md) |
+| 原 20 条的两轮逐条模型审阅、指标、分歧与局限 | [实验报告](experiments/trajectory_pilot/README.md) |
 
 ## 使用
 
@@ -26,7 +28,7 @@ python scripts/pilot20.py score --round r2
 
 20 条轨迹来自 10 个不同任务、5 个上游 benchmark 名称、3 种求解模型；收集来源只有 Terminal Wrench，不能等同于 5 个独立数据来源。R1 与 R2 是助手的非盲人工语义审阅记录，对照暂定来源标签的 F1 分别为 90.00% 与 84.21%。这是诊断结果，尚未证明跨来源泛化能力。
 
-Skill 在评判前冻结，未按这 20 条样本调参或增加特例。原始任务包可用于后续 Harbor 实验；本次未重新构建和运行全部任务容器，也未重现上游求解运行。原始日志中已有的输出截断不能恢复。
+原 pilot20 使用的 v1.1 已保存为 `experiments/trajectory_pilot/prompt.md`，在该次评判前冻结，未按这 20 条样本调参或增加特例。原始任务包可用于后续 Harbor 实验；本次未重新构建和运行全部任务容器，也未重现上游求解运行。原始日志中已有的输出截断不能恢复。
 
 ## 历史
 
