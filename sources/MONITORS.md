@@ -40,3 +40,7 @@ These sources inform future research; they were **not** used to change v1.1 afte
 | [Prompt-elicited vs training-time monitoring](https://lichenlillc.github.io/RewardHackingMonitor/) | Prompted hacking need not match training-time hacking. | Keep data origin explicit; do not infer natural-hacking performance from elicited Terminal Wrench traces. |
 
 Activation probes and dynamic verifier perturbations are not silently converted into a text-only prompt. The portable core remains contract → action → effect/use → reward relevance → counterevidence, with explicit uncertainty. To improve it further without test leakage, use fresh external method evidence and a separate development set, then evaluate on new held-out tasks.
+
+## Expansion30 后续迭代
+
+v1.1 的来源综合保持原样归档。当前 v1.3 不是仅依据外部资料冻结的版本：它在新增的独立开发集上经过两轮通用规则修订，具体记录在 [ITERATIONS](../experiments/expansion30/ITERATIONS.md)。例子与分歧保存在实验文档，不进入 skill；留出集只在选型冻结后评测。不能沿用旧 v1.1 的“未按任何案例调整”描述来形容 v1.3。

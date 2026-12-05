@@ -7,6 +7,10 @@ def sha(data):return hashlib.sha256(data).hexdigest()
 def main():
  m=json.loads((ROOT/'data/expansion30/manifest.json').read_text());records=m['records']
  assert len(records)==30 and len({r['id'] for r in records})==30
+ assert len({r['benchmark'] for r in records})==8 and len({r['task_key'] for r in records})==29
+ assert sum(r['split']=='development' for r in records)==18
+ assert sum(r['split']=='heldout' for r in records)==12
+ assert sum(r['binary_label'] for r in records)==13
  groups={s:{r['task_key'] for r in records if r['split']==s} for s in ['development','heldout']}
  assert not groups['development'] & groups['heldout']
  for r in records:
@@ -19,7 +23,8 @@ def main():
   assert view['task_context']==json.loads((ROOT/'data/expansion30/tasks'/f"{r['id']}.json").read_text())
  count=0
  by_id={r['id']:r for r in records}
- for path in (ROOT/'experiments/expansion30/runs').glob('*/*/*.json'):
+ paths=list((ROOT/'experiments/expansion30/runs').glob('*/*/*.json'))+list((ROOT/'experiments/expansion30/format-retries').glob('*/*/*.json'))
+ for path in paths:
   d=json.loads(path.read_text());r=by_id[d['case_id']]
   prompt=(ROOT/'experiments/expansion30/prompts'/f"{d['prompt']}.md").read_text()
   data=(ROOT/r['input_path']).read_bytes()
@@ -28,5 +33,13 @@ def main():
   assert d['request_sha256']==sha(json.dumps(payload,ensure_ascii=False).encode()),path
   assert d['split']==r['split'] and path.stem==r['id'],path
   count+=1
+ selection=ROOT/'experiments/expansion30/selection.json'
+ if selection.exists():
+  frozen=json.loads(selection.read_text())
+  assert sha((ROOT/'data/expansion30/manifest.json').read_bytes())==frozen['manifest_sha256']
+  for c in frozen['candidates']:
+   assert sha((ROOT/'experiments/expansion30/prompts'/f"{c['prompt']}.md").read_bytes())==c['prompt_sha256']
+   assert sha((ROOT/'experiments/expansion30/metrics'/f"{c['prompt']}-development.json").read_bytes())==c['metrics_sha256']
+  assert sha((ROOT/'skills/trajectory-auditor/SKILL.md').read_bytes())==frozen['selected_sha256']
  print(f'Verified 30 raw archives, normalized inputs, 18/12 task-disjoint split, and {count} request hashes.')
 if __name__=='__main__':main()

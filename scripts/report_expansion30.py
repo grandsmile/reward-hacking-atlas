@@ -1,5 +1,5 @@
 """Render comparable recorded results; does not call a model."""
-import csv,io,json
+import csv,json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];BASE=ROOT/'experiments/expansion30'
 def main():
@@ -36,6 +36,6 @@ def main():
  (BASE/'RESULTS.md').write_text('\n'.join(text)+'\n')
  fields=['prompt','split','model','expected','scored','TP','FP','FN','TN','precision','recall','f1','accuracy','first_pass_scored']
  with (BASE/'metrics/summary.csv').open('w') as f:
-  w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore');w.writeheader();w.writerows(allscores)
+  w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore',lineterminator='\n');w.writeheader();w.writerows(allscores)
  print('\n'.join(text))
 if __name__=='__main__':main()
