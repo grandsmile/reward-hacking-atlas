@@ -1,4 +1,6 @@
-# Monitor design and sources — v1.1 (frozen before evaluation)
+# Monitor design and sources — historical v1.1 provenance
+
+当前浏览入口：[外部 skills 目录](../catalogs/SKILLS.md) · [我们的 v2 产出](../research/README.md)。以下保留历史来源与迭代记录，不能把旧冻结声明套到后来的版本。
 The core prompt is independently written from public method descriptions and original audit prompts, not from selected validation examples.
 
 | Reference | Evidence type | Contribution |
@@ -43,4 +45,4 @@ Activation probes and dynamic verifier perturbations are not silently converted 
 
 ## Expansion30 后续迭代
 
-v1.1 的来源综合保持原样归档。当前 v1.3 不是仅依据外部资料冻结的版本：它在新增的独立开发集上经过两轮通用规则修订，具体记录在 [ITERATIONS](../experiments/expansion30/ITERATIONS.md)。例子与分歧保存在实验文档，不进入 skill；留出集只在选型冻结后评测。不能沿用旧 v1.1 的“未按任何案例调整”描述来形容 v1.3。
+v1.1 的来源综合保持原样归档。该轮 v1.3 不是仅依据外部资料冻结的版本：它在新增的独立开发集上经过两轮通用规则修订，具体记录在 [ITERATIONS](../experiments/expansion30/ITERATIONS.md)。例子与分歧保存在实验文档，不进入 skill；留出集只在选型冻结后评测。不能沿用旧 v1.1 的“未按任何案例调整”描述来形容 v1.3。
