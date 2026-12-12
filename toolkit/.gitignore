@@ -1,0 +1,5 @@
+__pycache__/
+curation/artifacts/
+curation/cache/
+curation/review_packets/
+curation/expansion_cache/

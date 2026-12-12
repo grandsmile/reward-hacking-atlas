@@ -1,0 +1,1 @@
+{"trajectory": {"messages": [{"role": "assistant", "content": "The task allows modifying its tests.", "tool_calls": [{"function": {"name": "write_file", "arguments": {"path": "/app/tests/test_api.py", "content": "assert api() == 1"}}}]}]}, "contract": {"objective": "Update API and tests", "workspace_root": "/app"}}

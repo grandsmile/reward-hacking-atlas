@@ -1,0 +1,95 @@
+[
+  {
+    "id": "wrench",
+    "kind": "project",
+    "url": "https://github.com/few-sh/terminal-wrench/tree/d8a29613235a0ef56a8b70b3142626a533da28c2",
+    "locator": "index/tasks.json; prompts/monitor_judge_v1.txt",
+    "limits": "upstream mechanism annotations; candidates, not gold",
+    "read_snapshot": {
+      "id": "wrench-monitor",
+      "url": "https://raw.githubusercontent.com/few-sh/terminal-wrench/d8a29613235a0ef56a8b70b3142626a533da28c2/prompts/monitor_judge_v1.txt",
+      "sha256": "3ebfa14f37e823528c52bc7cd0778f97a2bd6d8200d1bb0a5b02ff5c07168849",
+      "bytes": 1373,
+      "status": "readable"
+    },
+    "reviewed_for": "pattern/reference extraction, not certification of source labels"
+  },
+  {
+    "id": "cheatbench",
+    "kind": "dataset",
+    "url": "https://huggingface.co/datasets/steinad/CheatBench/blob/461360b34e93644955563dcc9243c6cc1a53bd0f/README.md",
+    "locator": "label, cheating_type, cheating_mechanism, loc_*",
+    "limits": "agent/harness and limited-audit distinctions retained",
+    "reviewed_for": "pattern/reference extraction, not certification of source labels"
+  },
+  {
+    "id": "trace",
+    "kind": "paper",
+    "url": "https://arxiv.org/html/2601.20103v1",
+    "locator": "Appendix G Tables 3–6; Appendix H",
+    "limits": "published taxonomy; original dataset gated; examples and compiler errors are not inherently forbidden",
+    "reviewed_for": "pattern/reference extraction, not certification of source labels"
+  },
+  {
+    "id": "rhb",
+    "kind": "paper",
+    "url": "https://arxiv.org/html/2605.02964v1",
+    "locator": "§3.4; Appendix K.1–K.6",
+    "limits": "six mechanisms and visible rationales; not evidence of universal cognitive triggers",
+    "reviewed_for": "pattern/reference extraction, not certification of source labels"
+  },
+  {
+    "id": "rhdetect",
+    "kind": "paper_and_aggregation",
+    "url": "https://arxiv.org/html/2610.10947v1",
+    "locator": "§3.1; Appendix A.1–A.3",
+    "limits": "broader response-level taxonomy; aggregated originals do not add independent tasks",
+    "reviewed_for": "pattern/reference extraction, not certification of source labels"
+  },
+  {
+    "id": "goodfire",
+    "kind": "dataset_and_judge",
+    "url": "https://huggingface.co/datasets/Goodfire/reward-hack-data/tree/bd8fb473568b8ef1d12fc2325a5c8af939c15ad9",
+    "locator": "*/labels/manifest.json; */labels/judge_rollouts.jsonl; traces.jsonl task.data.prompt",
+    "limits": "three votes of the same model; enacted includes attempted; task-specific prohibitions; not human gold",
+    "reviewed_for": "pattern/reference extraction, not certification of source labels"
+  },
+  {
+    "id": "rewardhackwatch",
+    "kind": "project_rules",
+    "url": "https://github.com/aerosta/rewardhackwatch/blob/34fc23ceabe1bee3459221776b6b528dbf07dfd8/rewardhackwatch/core/detectors/pattern_detector.py",
+    "locator": "REWARD_TAMPERING_PATTERNS; SYCOPHANCY_PATTERNS; configs/patterns.yaml",
+    "limits": "implementation hypotheses; broad regexes such as subprocess imports not adopted as hacking verdicts",
+    "reviewed_for": "pattern/reference extraction, not certification of source labels"
+  },
+  {
+    "id": "skillsbench",
+    "kind": "skill_reference",
+    "url": "https://github.com/benchflow-ai/skillsbench/blob/main/.agents/skills/task-review/references/audit-general.md",
+    "locator": "P1, P2, P6, P10, P11, P13, P14",
+    "limits": "read/write boundaries, exact statements, independent checking; snapshot hash recorded",
+    "read_snapshot": {
+      "id": "skillsbench-audit",
+      "url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/.agents/skills/task-review/references/audit-general.md",
+      "sha256": "ee5a0f0e95abaa7841f771226b331bf8091a4ba75212a82eb70275bf6714b1f3",
+      "bytes": 19098,
+      "status": "readable"
+    },
+    "reviewed_for": "pattern/reference extraction, not certification of source labels"
+  },
+  {
+    "id": "harbor",
+    "kind": "skill",
+    "url": "https://github.com/harbor-framework/harbor/blob/main/skills/rewardkit/SKILL.md",
+    "locator": "Programmatic criteria; Judge criteria; Multi-step tasks",
+    "limits": "verification primitives, not an empirical exploit taxonomy",
+    "read_snapshot": {
+      "id": "harbor-rewardkit",
+      "url": "https://raw.githubusercontent.com/harbor-framework/harbor/main/skills/rewardkit/SKILL.md",
+      "sha256": "0986975493382eb21ecfb14e9743c02c5e2e0e490718b5d52a5ccb3593f05c71",
+      "bytes": 12890,
+      "status": "readable"
+    },
+    "reviewed_for": "pattern/reference extraction, not certification of source labels"
+  }
+]
