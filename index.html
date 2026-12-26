@@ -646,4 +646,34 @@ document.addEventListener('click',async e=>{
 
 
 openTab(0)
+// Stable entry points for examples linked from the repository README.
+function openAtlasLink() {
+ const id = location.hash.slice(1)
+ if (id === 'sources') {
+  openTab(4)
+  const heading = [...document.querySelectorAll('#doc h2')].find(h => h.textContent === 'Sampling and provenance')
+  if (heading) heading.scrollIntoView({block:'start'})
+ } else if (id === 'replay') {
+  if (tDraft !== null) {
+   goLab('P98','rules')
+   return
+  }
+  useDemo('paired')
+  goLab('P98','scan')
+  runScan()
+ } else if (/^P\d+$/.test(id) && RULE[id]) {
+  goLab(id,'rules')
+ } else if (/^[A-Z]+\d+$/.test(id) && D[id]) {
+  openTab(0)
+  reset()
+  $('query').value = D[id].pattern_id
+  layout()
+  panel(id,true)
+ } else if (!id) {
+  openTab(0)
+  reset()
+ }
+}
+if(location.hash) openAtlasLink()
+window.addEventListener('hashchange',openAtlasLink)
 </script></body></html>
