@@ -1,5 +1,0 @@
-__pycache__/
-*.py[cod]
-!research/data/pilot20/tasks/**/environment/*.pyc
-.pytest_cache/
-.DS_Store
